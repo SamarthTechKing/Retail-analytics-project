@@ -1,0 +1,151 @@
+product_id,category,unit_price,unit_cost
+1,Beauty,12.76,7.09
+2,Home & Kitchen,119.37,68.96
+3,Sports,26.66,13.42
+4,Books,70.15,41.24
+5,Home & Kitchen,150.43,104.52
+6,Home & Kitchen,48.11,22.53
+7,Electronics,68.57,35.72
+8,Books,12.65,6.46
+9,Electronics,24.88,12.74
+10,Beauty,132.11,71.96
+11,Home & Kitchen,36.12,23.64
+12,Beauty,17.21,11.67
+13,Books,66.19,33.13
+14,Books,107.55,63.0
+15,Sports,32.52,19.81
+16,Apparel,66.3,38.48
+17,Electronics,84.78,47.35
+18,Sports,40.75,20.29
+19,Sports,36.63,20.95
+20,Electronics,146.82,80.8
+21,Electronics,18.31,11.88
+22,Books,51.17,32.79
+23,Books,43.26,20.92
+24,Home & Kitchen,43.03,20.32
+25,Beauty,81.67,55.29
+26,Books,69.57,40.62
+27,Sports,57.11,37.95
+28,Home & Kitchen,12.82,5.96
+29,Home & Kitchen,23.35,13.58
+30,Sports,38.78,22.68
+31,Books,49.81,33.13
+32,Sports,131.04,62.17
+33,Apparel,48.91,24.95
+34,Books,79.04,43.6
+35,Beauty,44.45,29.62
+36,Sports,74.74,51.18
+37,Books,46.9,32.74
+38,Electronics,20.58,14.2
+39,Apparel,68.29,30.83
+40,Beauty,63.63,29.39
+41,Books,15.44,7.52
+42,Electronics,44.45,23.88
+43,Books,44.14,29.02
+44,Electronics,29.88,20.11
+45,Beauty,19.7,9.79
+46,Apparel,54.6,33.03
+47,Electronics,122.83,83.44
+48,Home & Kitchen,72.66,41.12
+49,Beauty,13.98,6.65
+50,Beauty,116.57,65.8
+51,Sports,105.61,57.45
+52,Apparel,31.28,18.59
+53,Home & Kitchen,14.69,8.22
+54,Home & Kitchen,32.21,14.63
+55,Sports,33.93,23.7
+56,Electronics,15.56,9.12
+57,Electronics,54.0,30.69
+58,Home & Kitchen,25.62,17.64
+59,Apparel,17.92,8.76
+60,Electronics,38.15,18.97
+61,Beauty,120.51,78.57
+62,Books,82.49,42.5
+63,Sports,61.78,40.15
+64,Apparel,31.41,16.27
+65,Electronics,15.66,7.18
+66,Books,19.99,11.58
+67,Home & Kitchen,79.22,39.54
+68,Sports,25.45,16.27
+69,Electronics,50.76,30.98
+70,Home & Kitchen,62.27,42.4
+71,Electronics,13.38,8.64
+72,Sports,45.95,22.75
+73,Beauty,58.77,38.2
+74,Beauty,141.22,86.21
+75,Books,50.13,30.94
+76,Home & Kitchen,76.69,50.47
+77,Beauty,31.88,18.92
+78,Sports,89.69,50.81
+79,Home & Kitchen,17.08,10.4
+80,Electronics,63.69,33.4
+81,Apparel,51.78,25.66
+82,Electronics,100.43,60.67
+83,Sports,62.44,31.75
+84,Books,39.47,18.55
+85,Home & Kitchen,89.43,40.26
+86,Electronics,61.8,37.21
+87,Home & Kitchen,21.74,11.75
+88,Beauty,41.33,26.37
+89,Apparel,19.82,10.78
+90,Sports,58.51,33.44
+91,Electronics,63.03,34.78
+92,Apparel,127.52,78.12
+93,Sports,40.71,21.94
+94,Sports,36.19,25.01
+95,Books,14.28,9.77
+96,Beauty,40.69,26.94
+97,Books,37.57,25.55
+98,Books,49.41,27.78
+99,Home & Kitchen,36.81,21.5
+100,Home & Kitchen,36.86,23.43
+101,Apparel,49.31,30.77
+102,Beauty,42.89,28.85
+103,Sports,36.36,22.87
+104,Beauty,36.1,25.25
+105,Beauty,152.61,81.97
+106,Apparel,35.37,23.28
+107,Home & Kitchen,39.19,24.47
+108,Beauty,12.26,7.64
+109,Beauty,89.91,47.78
+110,Beauty,7.96,5.15
+111,Electronics,22.42,15.14
+112,Beauty,66.77,33.69
+113,Beauty,11.32,6.86
+114,Sports,28.14,15.42
+115,Books,44.97,31.36
+116,Electronics,42.46,24.19
+117,Beauty,27.53,13.96
+118,Books,76.97,41.98
+119,Beauty,80.13,49.16
+120,Apparel,68.09,31.94
+121,Apparel,32.59,19.58
+122,Books,51.14,34.92
+123,Electronics,29.88,19.8
+124,Sports,185.44,86.59
+125,Electronics,57.17,39.92
+126,Electronics,32.72,20.44
+127,Apparel,163.85,80.38
+128,Apparel,35.67,16.16
+129,Sports,55.68,27.44
+130,Beauty,77.8,51.31
+131,Sports,30.8,14.03
+132,Beauty,29.21,14.85
+133,Books,87.21,55.76
+134,Books,77.75,46.38
+135,Home & Kitchen,77.59,50.1
+136,Apparel,63.33,40.31
+137,Home & Kitchen,151.61,70.14
+138,Home & Kitchen,48.1,32.38
+139,Apparel,25.31,12.83
+140,Home & Kitchen,18.68,10.99
+141,Electronics,34.98,21.38
+142,Beauty,5.49,2.7
+143,Sports,109.25,75.83
+144,Apparel,60.82,34.79
+145,Electronics,25.15,11.68
+146,Books,91.41,62.55
+147,Sports,18.66,11.13
+148,Sports,22.19,13.86
+149,Sports,49.23,28.62
+150,Home & Kitchen,119.01,78.39

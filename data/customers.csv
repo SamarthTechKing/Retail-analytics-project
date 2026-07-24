@@ -1,0 +1,2001 @@
+customer_id,signup_date,region,acquisition_channel,loyalty_score
+1,2025-05-10,Central,Marketplace,0.24
+2,2025-11-10,Central,Web,0.187
+3,2023-05-02,West,Web,0.498
+4,2024-04-11,Central,Mobile App,0.346
+5,2023-11-27,West,Web,0.11
+6,2023-03-29,East,Web,0.18
+7,2025-05-21,Central,Web,0.105
+8,2023-05-11,West,Web,0.291
+9,2025-02-08,East,Web,0.463
+10,2023-12-10,Central,Web,0.307
+11,2025-03-16,East,Mobile App,0.313
+12,2024-01-21,Central,Mobile App,0.347
+13,2025-08-13,North,Web,0.168
+14,2023-10-04,North,Marketplace,0.184
+15,2024-04-04,West,Web,0.312
+16,2023-01-22,South,Web,0.19
+17,2023-09-10,North,Web,0.208
+18,2025-01-17,South,Mobile App,0.04
+19,2025-05-06,East,Web,0.477
+20,2024-04-19,East,Mobile App,0.4
+21,2024-05-25,South,Mobile App,0.153
+22,2024-11-30,West,Mobile App,0.179
+23,2025-09-02,Central,Mobile App,0.318
+24,2023-07-09,South,Marketplace,0.17
+25,2025-08-15,South,Web,0.169
+26,2024-11-17,South,Web,0.047
+27,2025-08-15,South,Mobile App,0.308
+28,2024-07-16,South,Mobile App,0.148
+29,2025-04-11,West,Web,0.469
+30,2024-10-08,North,Web,0.298
+31,2023-01-21,Central,Web,0.326
+32,2025-04-20,North,Web,0.272
+33,2023-06-16,South,Web,0.142
+34,2024-01-23,North,Marketplace,0.468
+35,2024-08-23,West,Mobile App,0.186
+36,2023-11-12,East,Web,0.267
+37,2023-01-14,North,Mobile App,0.151
+38,2023-08-30,Central,Marketplace,0.259
+39,2025-02-15,West,Web,0.189
+40,2024-07-18,East,Web,0.036
+41,2025-06-16,West,Mobile App,0.26
+42,2023-04-02,South,Mobile App,0.333
+43,2025-08-13,East,Web,0.513
+44,2024-05-23,Central,Marketplace,0.397
+45,2025-02-14,East,Web,0.151
+46,2023-02-04,Central,Web,0.189
+47,2023-07-25,South,Web,0.506
+48,2025-10-22,Central,Web,0.113
+49,2025-10-18,West,Mobile App,0.361
+50,2024-07-19,North,Marketplace,0.342
+51,2024-12-03,West,Web,0.458
+52,2024-02-06,West,Marketplace,0.075
+53,2024-12-30,East,Mobile App,0.393
+54,2023-06-11,South,Web,0.14
+55,2023-07-21,North,Mobile App,0.139
+56,2025-09-22,Central,Web,0.224
+57,2023-09-27,East,Mobile App,0.208
+58,2025-03-26,South,Web,0.225
+59,2024-03-31,North,Mobile App,0.513
+60,2025-10-13,West,Web,0.091
+61,2023-10-23,South,Mobile App,0.128
+62,2024-12-20,South,Mobile App,0.19
+63,2023-12-04,South,Web,0.12
+64,2025-05-28,West,Web,0.184
+65,2025-03-02,Central,Web,0.598
+66,2023-08-05,East,Mobile App,0.419
+67,2025-02-02,Central,Web,0.274
+68,2023-07-07,North,Mobile App,0.232
+69,2024-01-15,East,Web,0.06
+70,2024-05-07,North,Web,0.212
+71,2025-11-30,West,Web,0.229
+72,2023-01-15,Central,Web,0.199
+73,2023-03-06,South,Mobile App,0.319
+74,2024-06-04,East,Marketplace,0.34
+75,2024-10-09,South,Web,0.145
+76,2024-08-15,North,Mobile App,0.457
+77,2024-01-27,South,Web,0.344
+78,2024-02-23,South,Mobile App,0.038
+79,2023-10-16,West,Web,0.175
+80,2024-01-14,West,Mobile App,0.466
+81,2023-08-19,Central,Marketplace,0.024
+82,2025-10-14,North,Web,0.01
+83,2023-02-10,West,Mobile App,0.487
+84,2025-11-17,West,Web,0.162
+85,2023-05-15,Central,Web,0.123
+86,2023-07-20,East,Web,0.305
+87,2025-02-18,Central,Web,0.317
+88,2025-07-18,South,Web,0.189
+89,2025-11-22,South,Web,0.322
+90,2024-05-17,West,Web,0.368
+91,2024-02-11,West,Web,0.429
+92,2025-03-15,Central,Mobile App,0.325
+93,2023-04-09,Central,Marketplace,0.239
+94,2024-11-14,North,Web,0.117
+95,2024-12-26,South,Web,0.652
+96,2025-08-18,Central,Web,0.139
+97,2024-09-04,East,Marketplace,0.253
+98,2024-10-04,North,Mobile App,0.455
+99,2025-10-25,Central,Web,0.148
+100,2024-05-17,West,Web,0.269
+101,2025-02-05,Central,Web,0.399
+102,2024-02-02,West,Web,0.235
+103,2025-05-20,West,Marketplace,0.098
+104,2025-03-05,South,Marketplace,0.393
+105,2024-01-28,South,Web,0.25
+106,2023-07-26,Central,Mobile App,0.019
+107,2025-11-04,Central,Web,0.184
+108,2025-06-10,East,Web,0.562
+109,2025-05-13,North,Marketplace,0.412
+110,2025-01-12,North,Mobile App,0.292
+111,2024-07-17,Central,Web,0.38
+112,2025-10-17,South,Web,0.2
+113,2023-04-06,East,Mobile App,0.08
+114,2024-04-29,North,Mobile App,0.289
+115,2023-08-19,Central,Web,0.264
+116,2025-01-18,South,Web,0.267
+117,2024-06-24,South,Web,0.288
+118,2025-11-25,South,Marketplace,0.168
+119,2024-06-08,West,Mobile App,0.295
+120,2024-07-31,South,Web,0.267
+121,2024-11-12,Central,Mobile App,0.183
+122,2024-07-10,East,Mobile App,0.52
+123,2025-10-09,Central,Web,0.401
+124,2024-10-07,South,Web,0.569
+125,2025-03-06,East,Mobile App,0.353
+126,2025-11-17,North,Mobile App,0.275
+127,2023-07-09,North,Mobile App,0.019
+128,2024-09-24,Central,Marketplace,0.088
+129,2024-09-19,East,Web,0.193
+130,2025-08-30,Central,Web,0.64
+131,2024-12-10,East,Marketplace,0.116
+132,2024-10-10,East,Web,0.064
+133,2023-11-14,Central,Mobile App,0.23
+134,2024-11-14,East,Mobile App,0.091
+135,2024-10-25,South,Mobile App,0.075
+136,2024-03-17,East,Web,0.174
+137,2024-07-17,East,Mobile App,0.078
+138,2025-08-09,Central,Mobile App,0.343
+139,2024-11-29,North,Mobile App,0.4
+140,2023-04-23,West,Web,0.11
+141,2023-01-02,East,Web,0.454
+142,2024-10-03,West,Web,0.129
+143,2023-08-08,East,Web,0.192
+144,2025-05-04,Central,Web,0.204
+145,2024-01-20,Central,Marketplace,0.383
+146,2024-12-30,East,Mobile App,0.707
+147,2023-09-04,Central,Mobile App,0.114
+148,2025-04-15,Central,Mobile App,0.442
+149,2023-07-22,East,Web,0.348
+150,2023-05-03,North,Marketplace,0.163
+151,2024-02-05,East,Web,0.381
+152,2025-02-05,North,Web,0.278
+153,2023-10-21,Central,Web,0.079
+154,2023-10-07,North,Marketplace,0.322
+155,2025-06-02,Central,Marketplace,0.228
+156,2023-07-17,North,Web,0.22
+157,2025-09-08,North,Marketplace,0.367
+158,2025-01-21,East,Web,0.131
+159,2023-05-24,North,Web,0.456
+160,2024-08-31,Central,Mobile App,0.443
+161,2023-07-06,East,Marketplace,0.29
+162,2024-04-08,North,Mobile App,0.318
+163,2024-10-21,East,Mobile App,0.361
+164,2025-02-02,West,Mobile App,0.378
+165,2025-08-12,East,Mobile App,0.265
+166,2024-02-07,West,Marketplace,0.092
+167,2023-05-27,West,Mobile App,0.32
+168,2025-05-13,East,Marketplace,0.131
+169,2024-05-03,Central,Marketplace,0.148
+170,2025-07-17,Central,Web,0.36
+171,2024-07-04,Central,Mobile App,0.11
+172,2023-12-04,South,Web,0.454
+173,2025-05-21,West,Web,0.192
+174,2024-10-02,East,Mobile App,0.178
+175,2024-04-17,Central,Web,0.296
+176,2023-05-31,Central,Mobile App,0.335
+177,2023-09-20,East,Marketplace,0.49
+178,2023-05-24,West,Web,0.447
+179,2023-12-12,East,Web,0.364
+180,2024-09-15,South,Marketplace,0.394
+181,2025-10-13,South,Web,0.563
+182,2025-05-30,East,Web,0.322
+183,2023-01-02,West,Web,0.084
+184,2025-06-15,Central,Mobile App,0.344
+185,2023-09-11,South,Mobile App,0.381
+186,2024-03-28,South,Mobile App,0.414
+187,2025-11-26,West,Web,0.249
+188,2025-10-11,South,Mobile App,0.399
+189,2023-01-09,South,Mobile App,0.217
+190,2025-03-26,West,Web,0.091
+191,2023-07-27,East,Mobile App,0.46
+192,2024-02-08,Central,Mobile App,0.4
+193,2023-06-01,Central,Mobile App,0.308
+194,2023-02-23,South,Web,0.117
+195,2024-09-19,Central,Web,0.426
+196,2024-08-09,East,Web,0.325
+197,2023-04-14,South,Web,0.841
+198,2023-09-11,Central,Mobile App,0.317
+199,2024-05-24,North,Web,0.026
+200,2023-04-09,North,Mobile App,0.114
+201,2023-06-02,North,Web,0.089
+202,2025-07-02,North,Web,0.022
+203,2025-05-27,North,Mobile App,0.345
+204,2023-12-04,South,Web,0.541
+205,2025-04-01,West,Marketplace,0.076
+206,2025-08-14,West,Web,0.194
+207,2023-06-10,South,Web,0.408
+208,2025-03-11,South,Mobile App,0.325
+209,2024-02-02,East,Mobile App,0.003
+210,2025-03-26,West,Web,0.189
+211,2024-02-05,North,Web,0.162
+212,2024-10-01,South,Mobile App,0.226
+213,2025-11-22,North,Marketplace,0.26
+214,2024-11-18,West,Marketplace,0.543
+215,2024-04-04,Central,Web,0.138
+216,2025-08-12,Central,Marketplace,0.107
+217,2024-04-14,South,Web,0.312
+218,2025-11-11,East,Web,0.053
+219,2025-01-19,North,Mobile App,0.351
+220,2023-02-07,South,Web,0.447
+221,2023-08-18,East,Web,0.22
+222,2024-07-16,North,Web,0.144
+223,2024-03-13,West,Web,0.248
+224,2023-01-27,Central,Mobile App,0.358
+225,2023-08-14,East,Mobile App,0.038
+226,2025-03-08,North,Web,0.409
+227,2023-10-11,South,Mobile App,0.335
+228,2025-05-28,North,Marketplace,0.382
+229,2025-08-17,South,Mobile App,0.397
+230,2024-03-28,Central,Web,0.125
+231,2025-10-16,Central,Marketplace,0.27
+232,2025-03-26,North,Mobile App,0.478
+233,2024-10-20,North,Web,0.347
+234,2024-06-30,South,Web,0.068
+235,2023-01-17,South,Web,0.277
+236,2023-06-07,East,Mobile App,0.194
+237,2024-04-21,East,Web,0.27
+238,2024-06-01,East,Mobile App,0.175
+239,2023-04-09,North,Web,0.161
+240,2025-11-26,East,Marketplace,0.346
+241,2023-10-07,North,Web,0.329
+242,2024-05-11,Central,Marketplace,0.238
+243,2023-10-29,West,Marketplace,0.45
+244,2023-06-30,Central,Web,0.503
+245,2024-08-29,North,Web,0.126
+246,2024-11-30,North,Web,0.599
+247,2025-09-19,West,Marketplace,0.476
+248,2023-07-10,South,Mobile App,0.028
+249,2023-09-10,South,Web,0.059
+250,2025-09-07,South,Web,0.348
+251,2025-07-16,East,Web,0.241
+252,2023-05-08,South,Marketplace,0.048
+253,2023-01-18,East,Mobile App,0.249
+254,2024-07-19,East,Marketplace,0.131
+255,2024-07-23,South,Web,0.288
+256,2024-11-16,South,Web,0.493
+257,2024-09-17,West,Marketplace,0.492
+258,2025-05-03,West,Web,0.295
+259,2025-08-19,East,Marketplace,0.035
+260,2023-06-04,West,Web,0.564
+261,2024-05-04,East,Web,0.23
+262,2025-02-23,North,Mobile App,0.2
+263,2023-09-03,East,Marketplace,0.477
+264,2025-11-28,East,Marketplace,0.469
+265,2025-01-28,West,Web,0.503
+266,2024-06-21,North,Web,0.637
+267,2025-07-09,Central,Mobile App,0.38
+268,2024-02-12,Central,Mobile App,0.202
+269,2024-06-08,Central,Mobile App,0.178
+270,2025-04-07,North,Web,0.421
+271,2025-06-21,South,Marketplace,0.413
+272,2023-02-05,North,Mobile App,0.234
+273,2024-11-15,West,Mobile App,0.317
+274,2023-01-20,East,Mobile App,0.186
+275,2023-11-17,East,Web,0.459
+276,2024-05-26,West,Marketplace,0.704
+277,2024-02-04,West,Mobile App,0.418
+278,2024-10-15,East,Marketplace,0.121
+279,2025-08-29,South,Marketplace,0.399
+280,2024-04-15,South,Mobile App,0.046
+281,2025-04-13,South,Mobile App,0.186
+282,2024-12-27,West,Web,0.18
+283,2025-05-03,East,Web,0.104
+284,2023-02-20,East,Web,0.391
+285,2024-07-28,East,Web,0.459
+286,2023-05-30,North,Web,0.039
+287,2023-11-10,North,Web,0.276
+288,2024-07-23,Central,Web,0.199
+289,2023-11-01,North,Web,0.374
+290,2024-11-12,South,Web,0.367
+291,2025-04-17,South,Web,0.203
+292,2025-09-29,South,Mobile App,0.256
+293,2024-03-19,South,Mobile App,0.226
+294,2024-09-04,Central,Web,0.062
+295,2025-09-19,South,Mobile App,0.023
+296,2023-09-21,West,Mobile App,0.135
+297,2025-09-30,West,Web,0.16
+298,2023-01-05,West,Mobile App,0.324
+299,2025-02-12,North,Marketplace,0.104
+300,2025-05-26,East,Mobile App,0.402
+301,2025-09-18,Central,Web,0.183
+302,2025-06-02,West,Mobile App,0.3
+303,2023-02-16,West,Web,0.427
+304,2025-05-16,South,Mobile App,0.4
+305,2025-04-02,West,Marketplace,0.626
+306,2025-07-24,South,Mobile App,0.127
+307,2024-10-17,South,Marketplace,0.283
+308,2023-09-26,East,Web,0.293
+309,2024-01-05,North,Marketplace,0.037
+310,2024-09-27,South,Mobile App,0.413
+311,2024-10-18,South,Web,0.066
+312,2023-04-30,East,Mobile App,0.044
+313,2025-04-10,South,Web,0.609
+314,2025-01-10,Central,Web,0.233
+315,2023-04-27,North,Mobile App,0.382
+316,2025-03-01,Central,Web,0.612
+317,2025-10-09,West,Mobile App,0.192
+318,2024-09-25,North,Web,0.606
+319,2024-05-27,West,Web,0.113
+320,2025-03-12,South,Marketplace,0.129
+321,2024-07-13,East,Web,0.338
+322,2024-05-02,Central,Mobile App,0.654
+323,2025-06-15,West,Mobile App,0.382
+324,2024-12-04,South,Mobile App,0.237
+325,2024-08-03,Central,Marketplace,0.359
+326,2025-02-28,Central,Mobile App,0.464
+327,2025-05-10,West,Web,0.055
+328,2023-09-04,South,Marketplace,0.334
+329,2023-06-03,East,Web,0.181
+330,2025-09-23,West,Mobile App,0.35
+331,2024-11-27,Central,Marketplace,0.209
+332,2025-10-05,Central,Mobile App,0.247
+333,2023-04-04,North,Mobile App,0.227
+334,2025-08-15,South,Mobile App,0.479
+335,2025-10-08,North,Mobile App,0.604
+336,2024-03-28,East,Marketplace,0.089
+337,2025-06-30,West,Web,0.264
+338,2023-08-06,Central,Web,0.353
+339,2024-04-18,South,Web,0.282
+340,2024-03-07,Central,Mobile App,0.372
+341,2023-12-07,North,Web,0.495
+342,2024-07-04,North,Web,0.24
+343,2023-12-23,West,Web,0.139
+344,2023-01-23,South,Marketplace,0.377
+345,2024-06-05,South,Mobile App,0.05
+346,2025-03-12,West,Web,0.513
+347,2025-01-31,North,Web,0.142
+348,2024-03-17,North,Web,0.018
+349,2025-02-07,North,Web,0.334
+350,2025-10-12,Central,Web,0.067
+351,2024-05-30,East,Marketplace,0.574
+352,2025-11-05,North,Marketplace,0.404
+353,2025-03-02,East,Web,0.148
+354,2023-12-02,East,Web,0.196
+355,2023-09-15,South,Web,0.094
+356,2024-05-11,West,Web,0.45
+357,2025-06-14,Central,Web,0.437
+358,2023-06-09,East,Web,0.417
+359,2025-05-01,Central,Web,0.16
+360,2024-11-20,South,Mobile App,0.497
+361,2024-01-15,North,Mobile App,0.524
+362,2025-08-14,East,Mobile App,0.385
+363,2024-11-21,West,Web,0.214
+364,2023-10-12,South,Marketplace,0.274
+365,2024-02-01,Central,Marketplace,0.205
+366,2023-01-12,North,Web,0.186
+367,2024-05-13,Central,Web,0.447
+368,2025-01-23,West,Mobile App,0.603
+369,2023-02-04,East,Web,0.215
+370,2024-12-27,West,Web,0.118
+371,2025-04-28,Central,Mobile App,0.22
+372,2023-03-31,Central,Mobile App,0.45
+373,2025-02-14,West,Web,0.152
+374,2024-08-27,West,Mobile App,0.347
+375,2025-08-27,West,Marketplace,0.412
+376,2025-10-18,North,Web,0.398
+377,2024-02-22,Central,Mobile App,0.355
+378,2023-04-25,South,Web,0.207
+379,2024-09-08,North,Web,0.312
+380,2025-04-05,North,Mobile App,0.373
+381,2024-02-17,North,Web,0.206
+382,2024-12-29,South,Web,0.191
+383,2025-10-17,West,Web,0.039
+384,2025-01-30,Central,Mobile App,0.422
+385,2024-11-06,East,Mobile App,0.058
+386,2024-04-01,East,Web,0.192
+387,2025-07-08,Central,Mobile App,0.626
+388,2023-07-11,South,Web,0.396
+389,2025-01-08,East,Mobile App,0.467
+390,2025-09-04,North,Web,0.334
+391,2025-10-05,East,Mobile App,0.378
+392,2023-04-06,Central,Marketplace,0.451
+393,2024-10-24,North,Marketplace,0.144
+394,2023-02-06,East,Web,0.282
+395,2023-10-06,Central,Marketplace,0.484
+396,2023-08-05,South,Web,0.205
+397,2025-05-16,Central,Marketplace,0.363
+398,2025-05-22,South,Web,0.069
+399,2023-03-03,North,Web,0.519
+400,2024-08-18,Central,Web,0.337
+401,2024-12-29,West,Web,0.372
+402,2024-02-01,West,Mobile App,0.531
+403,2024-11-29,West,Marketplace,0.235
+404,2025-11-08,West,Mobile App,0.152
+405,2023-06-26,West,Mobile App,0.163
+406,2024-01-31,South,Mobile App,0.251
+407,2024-03-20,Central,Web,0.26
+408,2023-03-17,North,Web,0.261
+409,2023-09-22,West,Web,0.193
+410,2024-03-30,West,Web,0.418
+411,2024-12-18,North,Web,0.165
+412,2025-01-04,North,Web,0.336
+413,2025-04-30,West,Web,0.086
+414,2023-05-24,South,Web,0.309
+415,2025-06-03,North,Marketplace,0.317
+416,2024-01-31,Central,Web,0.166
+417,2025-11-14,Central,Mobile App,0.368
+418,2025-08-05,South,Mobile App,0.471
+419,2025-06-09,East,Mobile App,0.292
+420,2024-07-22,South,Web,0.365
+421,2025-11-28,West,Web,0.544
+422,2023-04-19,East,Web,0.186
+423,2025-07-23,West,Web,0.244
+424,2024-02-02,Central,Web,0.279
+425,2024-09-25,North,Mobile App,0.458
+426,2025-01-02,West,Mobile App,0.117
+427,2023-08-23,Central,Mobile App,0.238
+428,2024-10-19,South,Web,0.423
+429,2025-01-20,West,Web,0.34
+430,2024-08-10,Central,Mobile App,0.514
+431,2025-10-29,North,Web,0.341
+432,2025-08-11,West,Mobile App,0.309
+433,2024-05-06,Central,Mobile App,0.372
+434,2025-07-01,West,Web,0.311
+435,2023-06-19,North,Web,0.387
+436,2025-08-03,West,Web,0.169
+437,2025-03-05,West,Web,0.174
+438,2024-09-25,Central,Web,0.281
+439,2023-01-29,East,Web,0.283
+440,2023-12-05,West,Web,0.173
+441,2024-05-14,East,Mobile App,0.349
+442,2024-05-25,South,Mobile App,0.112
+443,2023-08-05,West,Web,0.672
+444,2024-03-20,East,Marketplace,0.471
+445,2025-05-25,South,Marketplace,0.083
+446,2023-06-16,Central,Marketplace,0.242
+447,2023-04-01,West,Mobile App,0.057
+448,2024-12-14,Central,Web,0.353
+449,2023-02-08,South,Web,0.565
+450,2023-06-22,Central,Mobile App,0.246
+451,2024-10-14,Central,Mobile App,0.091
+452,2025-01-23,North,Mobile App,0.364
+453,2024-04-20,South,Marketplace,0.132
+454,2024-03-31,Central,Mobile App,0.16
+455,2025-04-08,East,Web,0.359
+456,2025-06-13,South,Web,0.127
+457,2025-10-21,North,Web,0.143
+458,2024-01-22,West,Mobile App,0.3
+459,2023-12-14,Central,Mobile App,0.291
+460,2023-07-09,East,Mobile App,0.124
+461,2024-05-19,North,Mobile App,0.134
+462,2025-04-03,South,Marketplace,0.078
+463,2025-07-17,Central,Mobile App,0.17
+464,2025-07-22,North,Mobile App,0.086
+465,2023-05-14,North,Web,0.224
+466,2023-02-27,East,Marketplace,0.208
+467,2024-11-15,West,Mobile App,0.146
+468,2024-11-02,West,Web,0.208
+469,2023-06-22,West,Web,0.539
+470,2025-03-25,South,Marketplace,0.149
+471,2023-03-21,North,Web,0.035
+472,2025-06-04,South,Web,0.393
+473,2023-07-22,North,Web,0.267
+474,2025-02-02,East,Mobile App,0.385
+475,2023-02-16,East,Mobile App,0.095
+476,2024-10-17,South,Web,0.429
+477,2024-04-15,South,Web,0.327
+478,2025-08-28,East,Marketplace,0.455
+479,2025-11-01,Central,Mobile App,0.49
+480,2025-01-05,West,Marketplace,0.176
+481,2025-02-22,West,Web,0.33
+482,2025-08-25,East,Web,0.318
+483,2023-12-24,West,Web,0.37
+484,2025-08-29,Central,Mobile App,0.095
+485,2024-10-29,Central,Web,0.026
+486,2024-01-08,North,Web,0.343
+487,2025-10-28,South,Web,0.028
+488,2024-11-06,West,Web,0.477
+489,2023-03-31,Central,Mobile App,0.137
+490,2024-11-28,South,Web,0.165
+491,2024-06-23,South,Mobile App,0.299
+492,2025-01-01,North,Marketplace,0.272
+493,2025-05-18,South,Web,0.292
+494,2023-02-10,South,Mobile App,0.17
+495,2025-01-09,East,Marketplace,0.538
+496,2024-05-16,North,Marketplace,0.159
+497,2025-08-16,North,Web,0.294
+498,2025-07-17,West,Web,0.139
+499,2024-04-05,South,Web,0.066
+500,2025-01-01,West,Mobile App,0.405
+501,2025-01-21,Central,Mobile App,0.404
+502,2025-07-13,South,Mobile App,0.236
+503,2025-06-27,Central,Web,0.224
+504,2024-01-25,East,Web,0.084
+505,2025-06-01,South,Mobile App,0.407
+506,2023-09-13,West,Web,0.143
+507,2024-12-09,West,Mobile App,0.342
+508,2024-03-25,South,Web,0.419
+509,2023-01-10,West,Web,0.224
+510,2025-04-03,South,Web,0.183
+511,2025-03-08,North,Web,0.363
+512,2025-05-26,West,Web,0.212
+513,2025-10-25,South,Web,0.281
+514,2025-10-12,South,Web,0.198
+515,2024-01-09,West,Web,0.219
+516,2023-05-26,North,Web,0.55
+517,2023-08-12,West,Mobile App,0.37
+518,2023-06-26,South,Web,0.23
+519,2025-05-02,North,Mobile App,0.191
+520,2023-03-04,Central,Mobile App,0.103
+521,2025-04-06,East,Mobile App,0.234
+522,2025-03-05,West,Marketplace,0.03
+523,2024-11-19,South,Web,0.385
+524,2023-04-15,North,Mobile App,0.169
+525,2024-05-25,North,Marketplace,0.481
+526,2024-01-20,Central,Marketplace,0.198
+527,2024-02-09,West,Web,0.392
+528,2025-04-02,North,Web,0.293
+529,2024-06-01,Central,Web,0.286
+530,2024-04-20,South,Mobile App,0.021
+531,2024-12-09,Central,Mobile App,0.4
+532,2025-02-09,West,Web,0.459
+533,2025-11-12,Central,Mobile App,0.19
+534,2025-09-23,North,Mobile App,0.313
+535,2024-11-07,North,Web,0.234
+536,2024-12-14,East,Marketplace,0.305
+537,2023-03-24,Central,Mobile App,0.053
+538,2024-04-01,South,Web,0.381
+539,2023-01-01,West,Mobile App,0.278
+540,2023-02-20,East,Web,0.337
+541,2024-11-15,Central,Mobile App,0.269
+542,2024-12-17,South,Marketplace,0.278
+543,2024-03-24,East,Marketplace,0.353
+544,2025-05-30,North,Web,0.417
+545,2024-05-02,West,Web,0.243
+546,2023-02-03,Central,Web,0.117
+547,2023-04-05,South,Mobile App,0.164
+548,2023-06-03,North,Web,0.294
+549,2023-09-07,East,Mobile App,0.481
+550,2024-11-04,West,Web,0.243
+551,2024-03-13,East,Web,0.276
+552,2023-04-28,East,Web,0.757
+553,2025-02-09,South,Marketplace,0.704
+554,2023-09-25,North,Mobile App,0.098
+555,2023-08-24,Central,Web,0.409
+556,2024-01-24,South,Web,0.371
+557,2025-09-16,West,Mobile App,0.038
+558,2025-02-01,East,Web,0.234
+559,2024-02-05,West,Mobile App,0.369
+560,2024-09-15,South,Mobile App,0.372
+561,2025-02-05,South,Mobile App,0.386
+562,2025-07-07,Central,Mobile App,0.377
+563,2025-05-02,East,Mobile App,0.218
+564,2024-07-31,South,Marketplace,0.035
+565,2023-03-16,West,Marketplace,0.124
+566,2024-03-10,Central,Mobile App,0.118
+567,2023-04-13,West,Web,0.103
+568,2025-02-02,East,Web,0.451
+569,2025-01-07,Central,Web,0.166
+570,2025-03-16,Central,Mobile App,0.193
+571,2023-04-08,Central,Mobile App,0.3
+572,2025-03-08,North,Web,0.069
+573,2025-05-08,Central,Web,0.393
+574,2024-03-10,West,Web,0.426
+575,2024-03-22,West,Marketplace,0.057
+576,2023-09-06,East,Mobile App,0.472
+577,2023-06-15,South,Mobile App,0.104
+578,2025-09-10,South,Web,0.143
+579,2025-10-16,North,Mobile App,0.456
+580,2024-06-25,Central,Web,0.333
+581,2025-01-28,North,Mobile App,0.457
+582,2023-03-22,East,Web,0.305
+583,2023-05-13,East,Web,0.13
+584,2025-03-07,South,Web,0.263
+585,2025-06-18,East,Web,0.207
+586,2023-05-18,Central,Marketplace,0.448
+587,2023-07-03,West,Web,0.489
+588,2025-02-23,East,Web,0.214
+589,2025-09-10,North,Mobile App,0.179
+590,2023-03-10,Central,Marketplace,0.221
+591,2024-06-29,East,Web,0.459
+592,2023-02-22,East,Mobile App,0.424
+593,2023-07-24,Central,Marketplace,0.178
+594,2023-05-06,East,Web,0.504
+595,2023-02-12,West,Web,0.185
+596,2023-04-21,South,Web,0.237
+597,2025-01-30,Central,Mobile App,0.123
+598,2025-04-27,North,Web,0.337
+599,2023-04-05,East,Web,0.298
+600,2025-06-18,South,Mobile App,0.077
+601,2023-12-26,North,Mobile App,0.271
+602,2025-06-18,North,Web,0.166
+603,2023-10-08,West,Mobile App,0.383
+604,2024-10-28,South,Web,0.282
+605,2023-04-03,Central,Web,0.28
+606,2024-11-02,South,Mobile App,0.04
+607,2023-03-02,South,Marketplace,0.108
+608,2024-09-25,North,Web,0.483
+609,2025-10-25,West,Marketplace,0.39
+610,2024-08-26,West,Mobile App,0.197
+611,2024-11-12,South,Web,0.111
+612,2024-06-17,South,Mobile App,0.155
+613,2025-04-17,East,Web,0.138
+614,2024-10-06,North,Marketplace,0.285
+615,2023-08-21,Central,Marketplace,0.151
+616,2024-06-07,Central,Web,0.053
+617,2023-12-12,West,Web,0.294
+618,2024-06-29,North,Web,0.269
+619,2025-03-04,West,Web,0.168
+620,2023-09-06,Central,Web,0.034
+621,2023-02-16,South,Web,0.396
+622,2023-08-02,North,Mobile App,0.161
+623,2023-08-27,North,Web,0.425
+624,2023-12-16,East,Mobile App,0.135
+625,2023-04-17,South,Mobile App,0.008
+626,2025-04-10,South,Web,0.448
+627,2023-02-17,West,Marketplace,0.154
+628,2023-12-03,North,Web,0.06
+629,2025-11-15,West,Web,0.31
+630,2025-03-14,South,Mobile App,0.383
+631,2023-01-08,East,Web,0.132
+632,2024-09-16,North,Mobile App,0.421
+633,2024-12-19,South,Marketplace,0.59
+634,2023-10-30,East,Marketplace,0.447
+635,2024-09-30,Central,Mobile App,0.394
+636,2023-02-25,South,Mobile App,0.321
+637,2024-12-26,Central,Web,0.341
+638,2024-06-09,West,Web,0.374
+639,2024-04-18,Central,Mobile App,0.055
+640,2023-01-28,South,Web,0.215
+641,2023-03-19,Central,Web,0.723
+642,2023-12-31,North,Web,0.218
+643,2024-10-27,South,Mobile App,0.078
+644,2024-06-09,East,Web,0.349
+645,2024-11-29,Central,Mobile App,0.067
+646,2025-06-01,North,Web,0.245
+647,2025-10-27,West,Web,0.273
+648,2025-10-23,West,Web,0.407
+649,2025-07-07,Central,Web,0.174
+650,2025-01-19,West,Marketplace,0.025
+651,2023-12-29,East,Web,0.274
+652,2025-03-16,South,Web,0.351
+653,2025-01-08,North,Mobile App,0.386
+654,2025-11-04,Central,Web,0.042
+655,2024-04-29,West,Web,0.329
+656,2023-01-28,South,Web,0.223
+657,2024-12-14,East,Marketplace,0.212
+658,2025-11-28,West,Mobile App,0.052
+659,2023-03-27,West,Web,0.086
+660,2023-05-06,North,Web,0.196
+661,2025-03-22,East,Web,0.015
+662,2024-06-20,East,Web,0.513
+663,2023-05-25,Central,Mobile App,0.007
+664,2023-01-25,North,Marketplace,0.148
+665,2023-03-08,Central,Web,0.319
+666,2023-08-21,North,Mobile App,0.337
+667,2023-04-19,East,Web,0.209
+668,2023-04-21,North,Web,0.046
+669,2023-08-16,North,Web,0.076
+670,2023-04-21,North,Web,0.608
+671,2023-02-03,South,Marketplace,0.32
+672,2024-09-14,South,Web,0.522
+673,2025-01-17,East,Web,0.306
+674,2024-08-17,North,Marketplace,0.535
+675,2024-02-29,East,Marketplace,0.447
+676,2024-09-04,South,Mobile App,0.159
+677,2024-11-22,North,Marketplace,0.32
+678,2023-11-11,Central,Web,0.118
+679,2025-05-26,South,Mobile App,0.092
+680,2024-10-23,South,Mobile App,0.135
+681,2023-10-04,South,Marketplace,0.438
+682,2024-09-15,North,Mobile App,0.168
+683,2024-05-30,West,Web,0.273
+684,2025-04-22,Central,Mobile App,0.167
+685,2023-12-16,Central,Web,0.154
+686,2025-04-02,East,Web,0.503
+687,2025-01-28,North,Web,0.435
+688,2025-06-17,South,Marketplace,0.5
+689,2023-08-31,West,Web,0.581
+690,2024-06-26,North,Mobile App,0.223
+691,2025-11-29,North,Web,0.15
+692,2023-08-17,West,Marketplace,0.37
+693,2024-07-01,South,Web,0.17
+694,2025-07-08,North,Mobile App,0.256
+695,2023-01-06,Central,Marketplace,0.195
+696,2024-04-12,Central,Web,0.094
+697,2023-03-16,West,Web,0.459
+698,2023-01-04,South,Mobile App,0.263
+699,2024-10-07,West,Marketplace,0.463
+700,2023-04-28,North,Mobile App,0.318
+701,2025-05-30,Central,Web,0.46
+702,2024-05-18,East,Marketplace,0.167
+703,2025-08-04,West,Web,0.592
+704,2024-07-27,East,Mobile App,0.486
+705,2023-07-13,East,Mobile App,0.076
+706,2025-04-26,Central,Web,0.283
+707,2024-12-15,West,Mobile App,0.112
+708,2025-11-15,East,Mobile App,0.667
+709,2023-06-22,North,Marketplace,0.553
+710,2023-11-22,South,Web,0.675
+711,2025-04-15,South,Web,0.285
+712,2024-12-24,Central,Mobile App,0.278
+713,2023-08-13,West,Web,0.346
+714,2024-06-15,West,Web,0.499
+715,2023-04-23,South,Marketplace,0.116
+716,2023-05-20,North,Web,0.257
+717,2024-07-12,South,Marketplace,0.442
+718,2023-01-01,South,Web,0.572
+719,2023-03-31,West,Web,0.345
+720,2024-10-15,East,Mobile App,0.542
+721,2023-11-16,North,Mobile App,0.642
+722,2023-05-19,West,Mobile App,0.215
+723,2025-04-24,South,Mobile App,0.341
+724,2023-09-16,East,Mobile App,0.321
+725,2025-06-20,North,Web,0.289
+726,2024-11-20,Central,Web,0.295
+727,2023-01-10,North,Web,0.298
+728,2023-09-18,North,Mobile App,0.05
+729,2023-06-21,South,Web,0.262
+730,2025-06-16,South,Web,0.387
+731,2023-01-13,Central,Web,0.381
+732,2023-11-17,Central,Web,0.123
+733,2023-11-25,Central,Web,0.478
+734,2025-02-23,West,Mobile App,0.369
+735,2025-02-15,West,Web,0.338
+736,2025-06-29,South,Marketplace,0.17
+737,2023-11-14,South,Mobile App,0.34
+738,2023-08-24,Central,Web,0.213
+739,2023-11-30,West,Mobile App,0.528
+740,2024-01-11,East,Web,0.091
+741,2024-08-10,West,Mobile App,0.326
+742,2024-05-27,South,Marketplace,0.172
+743,2025-07-06,West,Mobile App,0.221
+744,2025-05-22,South,Mobile App,0.22
+745,2023-09-27,Central,Web,0.16
+746,2025-03-08,Central,Web,0.051
+747,2024-12-25,Central,Marketplace,0.387
+748,2023-01-05,East,Web,0.152
+749,2025-04-30,East,Web,0.378
+750,2023-03-19,South,Web,0.286
+751,2024-07-27,North,Mobile App,0.16
+752,2023-05-12,East,Web,0.093
+753,2024-08-23,South,Marketplace,0.376
+754,2023-03-30,West,Web,0.242
+755,2024-02-06,Central,Web,0.221
+756,2023-10-23,Central,Mobile App,0.177
+757,2024-09-07,Central,Web,0.319
+758,2025-03-10,South,Mobile App,0.476
+759,2024-02-26,Central,Web,0.01
+760,2025-11-12,East,Web,0.119
+761,2024-07-28,West,Web,0.24
+762,2023-05-23,Central,Marketplace,0.233
+763,2025-09-19,South,Mobile App,0.405
+764,2024-10-26,West,Mobile App,0.246
+765,2023-05-25,Central,Web,0.529
+766,2025-10-03,North,Mobile App,0.443
+767,2024-05-17,Central,Web,0.257
+768,2025-03-31,East,Marketplace,0.223
+769,2023-04-14,West,Mobile App,0.508
+770,2025-11-28,East,Mobile App,0.225
+771,2023-07-17,North,Web,0.237
+772,2024-08-01,North,Mobile App,0.039
+773,2024-01-26,East,Web,0.029
+774,2024-07-07,West,Marketplace,0.559
+775,2025-11-04,North,Web,0.234
+776,2024-04-22,North,Web,0.328
+777,2025-07-11,Central,Web,0.103
+778,2024-02-24,South,Web,0.466
+779,2023-06-06,North,Web,0.192
+780,2024-07-03,West,Marketplace,0.375
+781,2025-10-17,West,Mobile App,0.245
+782,2025-09-23,Central,Marketplace,0.232
+783,2025-08-08,West,Mobile App,0.356
+784,2023-10-16,Central,Web,0.299
+785,2023-07-15,North,Mobile App,0.382
+786,2024-08-20,North,Web,0.108
+787,2024-05-31,North,Marketplace,0.211
+788,2025-05-14,North,Web,0.562
+789,2025-03-16,South,Web,0.09
+790,2025-03-25,South,Web,0.245
+791,2023-08-16,North,Web,0.166
+792,2023-08-04,West,Web,0.224
+793,2025-08-05,Central,Web,0.242
+794,2023-01-15,East,Mobile App,0.196
+795,2023-02-16,Central,Mobile App,0.393
+796,2023-11-20,East,Web,0.195
+797,2025-04-23,East,Web,0.139
+798,2023-05-10,North,Marketplace,0.346
+799,2023-04-05,East,Web,0.028
+800,2024-09-18,North,Marketplace,0.036
+801,2025-01-24,South,Web,0.182
+802,2025-03-04,West,Mobile App,0.41
+803,2023-03-10,East,Mobile App,0.418
+804,2023-01-11,West,Mobile App,0.198
+805,2025-05-21,North,Marketplace,0.077
+806,2024-07-03,East,Web,0.333
+807,2024-12-12,Central,Web,0.076
+808,2023-01-23,South,Mobile App,0.353
+809,2025-03-25,South,Mobile App,0.044
+810,2023-12-12,East,Web,0.367
+811,2023-10-29,South,Mobile App,0.23
+812,2023-12-29,Central,Web,0.433
+813,2024-01-31,West,Web,0.182
+814,2023-08-06,Central,Mobile App,0.216
+815,2023-05-21,South,Web,0.215
+816,2025-08-15,West,Mobile App,0.399
+817,2025-09-11,Central,Web,0.156
+818,2025-09-19,North,Web,0.495
+819,2025-04-07,North,Mobile App,0.103
+820,2024-11-13,West,Mobile App,0.636
+821,2025-09-30,West,Web,0.33
+822,2023-12-22,West,Web,0.194
+823,2025-10-04,North,Web,0.128
+824,2025-06-06,Central,Web,0.354
+825,2023-05-07,West,Marketplace,0.073
+826,2025-10-05,North,Marketplace,0.588
+827,2024-08-26,West,Web,0.174
+828,2025-10-10,West,Web,0.148
+829,2023-02-20,West,Marketplace,0.367
+830,2025-11-18,North,Mobile App,0.53
+831,2025-02-17,Central,Mobile App,0.29
+832,2025-03-24,North,Mobile App,0.072
+833,2024-02-24,North,Web,0.371
+834,2025-09-09,West,Web,0.621
+835,2025-04-04,East,Marketplace,0.245
+836,2025-10-21,East,Mobile App,0.287
+837,2024-07-20,East,Web,0.135
+838,2024-01-06,North,Web,0.188
+839,2025-07-24,West,Web,0.431
+840,2024-10-22,East,Mobile App,0.233
+841,2025-08-26,South,Web,0.285
+842,2023-07-21,South,Web,0.117
+843,2023-11-09,South,Marketplace,0.311
+844,2023-04-27,Central,Web,0.425
+845,2025-07-25,West,Web,0.335
+846,2024-07-28,North,Web,0.296
+847,2023-09-01,North,Web,0.152
+848,2024-06-20,West,Web,0.288
+849,2023-03-16,Central,Marketplace,0.3
+850,2024-01-21,West,Marketplace,0.079
+851,2024-04-19,Central,Web,0.131
+852,2024-02-22,East,Web,0.359
+853,2023-12-13,East,Mobile App,0.316
+854,2024-10-01,Central,Web,0.148
+855,2025-07-27,West,Web,0.417
+856,2025-08-12,East,Marketplace,0.425
+857,2025-05-25,West,Web,0.225
+858,2025-02-01,East,Web,0.38
+859,2024-10-25,West,Web,0.115
+860,2023-01-25,West,Web,0.259
+861,2024-12-10,South,Web,0.222
+862,2023-06-26,Central,Web,0.384
+863,2023-10-12,North,Web,0.459
+864,2023-03-04,Central,Mobile App,0.153
+865,2025-09-29,West,Web,0.106
+866,2024-10-23,West,Web,0.294
+867,2024-10-27,Central,Mobile App,0.169
+868,2023-06-05,West,Marketplace,0.154
+869,2025-08-24,East,Web,0.412
+870,2025-04-28,West,Web,0.245
+871,2024-11-19,Central,Web,0.361
+872,2023-05-28,Central,Mobile App,0.418
+873,2023-12-08,Central,Web,0.403
+874,2024-04-20,South,Web,0.191
+875,2024-07-14,South,Web,0.255
+876,2023-11-23,South,Web,0.336
+877,2025-09-16,South,Web,0.436
+878,2023-08-03,South,Web,0.261
+879,2024-03-10,South,Mobile App,0.26
+880,2025-08-09,South,Mobile App,0.15
+881,2024-12-23,Central,Web,0.109
+882,2023-02-01,North,Web,0.389
+883,2024-10-31,South,Web,0.395
+884,2023-10-12,Central,Web,0.272
+885,2024-03-04,North,Marketplace,0.301
+886,2023-10-13,South,Marketplace,0.245
+887,2025-11-08,North,Web,0.48
+888,2023-01-18,North,Web,0.32
+889,2025-02-07,East,Web,0.45
+890,2024-08-12,West,Mobile App,0.117
+891,2025-10-06,East,Mobile App,0.423
+892,2023-07-13,North,Mobile App,0.146
+893,2024-05-16,Central,Mobile App,0.198
+894,2025-09-14,South,Web,0.328
+895,2023-04-24,West,Mobile App,0.489
+896,2025-08-04,South,Mobile App,0.272
+897,2025-04-10,Central,Mobile App,0.187
+898,2025-07-13,West,Web,0.201
+899,2023-02-24,East,Mobile App,0.051
+900,2025-03-10,North,Mobile App,0.222
+901,2025-02-16,Central,Mobile App,0.105
+902,2023-06-11,North,Mobile App,0.248
+903,2023-03-28,North,Mobile App,0.221
+904,2023-02-24,South,Mobile App,0.092
+905,2025-10-28,Central,Mobile App,0.195
+906,2025-04-12,North,Mobile App,0.17
+907,2023-11-09,East,Web,0.475
+908,2025-01-28,West,Web,0.159
+909,2024-03-18,Central,Web,0.329
+910,2023-11-24,South,Mobile App,0.355
+911,2025-01-30,Central,Mobile App,0.19
+912,2024-08-01,South,Marketplace,0.163
+913,2025-10-03,West,Web,0.287
+914,2023-04-06,East,Web,0.107
+915,2025-03-24,North,Web,0.097
+916,2024-05-05,Central,Web,0.126
+917,2024-03-27,South,Mobile App,0.315
+918,2023-06-14,West,Web,0.481
+919,2023-07-01,North,Mobile App,0.063
+920,2024-04-13,West,Mobile App,0.212
+921,2025-06-28,East,Web,0.054
+922,2025-01-04,North,Marketplace,0.178
+923,2025-04-02,North,Web,0.262
+924,2025-08-01,North,Web,0.114
+925,2023-01-07,South,Marketplace,0.239
+926,2023-11-26,North,Marketplace,0.054
+927,2025-02-13,West,Web,0.043
+928,2023-05-31,South,Web,0.254
+929,2023-05-27,North,Web,0.264
+930,2025-07-03,West,Web,0.236
+931,2024-11-30,West,Marketplace,0.567
+932,2023-03-23,Central,Mobile App,0.377
+933,2024-05-28,West,Web,0.067
+934,2025-03-25,East,Marketplace,0.269
+935,2024-12-09,North,Web,0.209
+936,2025-01-15,North,Web,0.195
+937,2025-10-19,North,Marketplace,0.196
+938,2024-12-07,West,Mobile App,0.199
+939,2024-04-15,West,Mobile App,0.013
+940,2024-01-31,North,Mobile App,0.284
+941,2023-09-18,South,Mobile App,0.314
+942,2025-03-15,South,Web,0.497
+943,2025-07-22,East,Mobile App,0.616
+944,2025-06-23,Central,Marketplace,0.259
+945,2025-07-28,East,Web,0.284
+946,2025-05-03,North,Mobile App,0.431
+947,2024-08-15,North,Web,0.375
+948,2024-12-14,North,Web,0.233
+949,2024-09-23,Central,Mobile App,0.416
+950,2023-02-28,West,Web,0.678
+951,2023-05-08,Central,Mobile App,0.469
+952,2025-01-05,East,Web,0.29
+953,2024-12-21,West,Marketplace,0.195
+954,2024-06-09,West,Web,0.401
+955,2024-06-04,East,Web,0.038
+956,2024-07-05,West,Web,0.173
+957,2023-08-25,South,Marketplace,0.151
+958,2024-05-08,East,Mobile App,0.253
+959,2023-01-04,East,Mobile App,0.277
+960,2024-10-27,South,Web,0.079
+961,2024-03-17,Central,Web,0.363
+962,2023-01-29,Central,Web,0.086
+963,2024-09-01,Central,Mobile App,0.505
+964,2025-03-15,West,Web,0.454
+965,2023-03-16,South,Marketplace,0.155
+966,2025-04-17,East,Mobile App,0.147
+967,2023-05-08,East,Web,0.114
+968,2023-02-11,East,Web,0.158
+969,2023-02-10,West,Mobile App,0.449
+970,2025-07-22,West,Web,0.161
+971,2023-02-03,Central,Web,0.526
+972,2025-11-06,West,Web,0.243
+973,2025-09-24,Central,Mobile App,0.293
+974,2024-08-10,Central,Mobile App,0.639
+975,2023-12-08,East,Web,0.522
+976,2023-01-27,West,Web,0.101
+977,2024-10-07,Central,Web,0.379
+978,2024-12-31,South,Mobile App,0.259
+979,2023-06-17,South,Web,0.092
+980,2024-09-01,West,Web,0.056
+981,2023-09-25,East,Marketplace,0.315
+982,2025-03-31,East,Marketplace,0.101
+983,2024-03-30,Central,Marketplace,0.335
+984,2025-06-24,West,Mobile App,0.337
+985,2025-07-10,South,Web,0.385
+986,2025-09-07,Central,Web,0.374
+987,2024-12-02,Central,Web,0.302
+988,2024-09-25,North,Web,0.332
+989,2023-05-10,West,Marketplace,0.457
+990,2025-10-16,Central,Mobile App,0.325
+991,2025-03-29,South,Mobile App,0.425
+992,2024-11-23,North,Web,0.344
+993,2025-03-04,South,Marketplace,0.067
+994,2023-01-29,East,Mobile App,0.381
+995,2023-05-29,North,Web,0.234
+996,2023-01-11,North,Marketplace,0.484
+997,2024-11-06,Central,Web,0.256
+998,2023-07-06,East,Web,0.199
+999,2025-03-17,Central,Mobile App,0.225
+1000,2025-01-13,West,Mobile App,0.161
+1001,2023-04-08,South,Web,0.233
+1002,2023-02-24,South,Web,0.082
+1003,2024-09-14,Central,Marketplace,0.483
+1004,2024-10-25,South,Mobile App,0.399
+1005,2025-01-27,South,Mobile App,0.624
+1006,2024-02-10,West,Web,0.404
+1007,2023-03-10,East,Web,0.019
+1008,2025-01-20,North,Web,0.294
+1009,2025-08-15,Central,Web,0.336
+1010,2023-12-31,Central,Web,0.062
+1011,2024-04-26,West,Web,0.269
+1012,2023-07-20,West,Mobile App,0.095
+1013,2023-06-03,North,Web,0.18
+1014,2023-03-14,East,Mobile App,0.457
+1015,2024-12-13,Central,Web,0.139
+1016,2023-10-23,West,Web,0.331
+1017,2025-11-06,Central,Web,0.035
+1018,2023-03-02,South,Web,0.534
+1019,2025-07-27,Central,Web,0.286
+1020,2023-02-11,East,Marketplace,0.193
+1021,2023-01-25,East,Mobile App,0.328
+1022,2025-11-28,Central,Web,0.622
+1023,2023-05-11,South,Web,0.166
+1024,2023-04-18,East,Mobile App,0.116
+1025,2023-06-21,West,Mobile App,0.367
+1026,2023-04-12,Central,Web,0.172
+1027,2025-05-15,South,Mobile App,0.198
+1028,2024-06-07,West,Mobile App,0.512
+1029,2023-10-02,Central,Mobile App,0.19
+1030,2025-03-27,South,Mobile App,0.36
+1031,2025-08-14,West,Marketplace,0.412
+1032,2025-11-06,East,Marketplace,0.269
+1033,2023-11-26,Central,Web,0.014
+1034,2023-01-12,Central,Mobile App,0.424
+1035,2023-08-04,East,Mobile App,0.195
+1036,2023-12-05,North,Mobile App,0.659
+1037,2024-10-22,West,Marketplace,0.333
+1038,2024-01-09,East,Web,0.195
+1039,2025-09-02,Central,Web,0.006
+1040,2024-12-10,West,Web,0.092
+1041,2024-04-10,West,Web,0.433
+1042,2024-05-03,North,Web,0.17
+1043,2023-02-16,Central,Mobile App,0.125
+1044,2025-02-16,South,Web,0.122
+1045,2025-11-05,North,Mobile App,0.371
+1046,2024-12-11,North,Mobile App,0.198
+1047,2024-02-05,South,Web,0.17
+1048,2025-09-07,South,Web,0.123
+1049,2023-09-07,North,Mobile App,0.617
+1050,2024-01-26,West,Mobile App,0.121
+1051,2023-12-01,East,Marketplace,0.278
+1052,2024-09-20,East,Marketplace,0.494
+1053,2023-05-17,North,Marketplace,0.636
+1054,2025-06-01,West,Mobile App,0.443
+1055,2024-11-18,South,Marketplace,0.087
+1056,2025-04-06,North,Mobile App,0.377
+1057,2024-12-27,Central,Marketplace,0.503
+1058,2024-08-16,West,Web,0.216
+1059,2025-09-16,Central,Marketplace,0.281
+1060,2024-01-07,Central,Web,0.212
+1061,2025-07-23,North,Mobile App,0.522
+1062,2025-09-21,West,Web,0.303
+1063,2024-02-06,Central,Web,0.586
+1064,2024-09-06,West,Web,0.051
+1065,2025-09-21,East,Web,0.061
+1066,2024-09-11,Central,Web,0.504
+1067,2023-07-07,Central,Mobile App,0.113
+1068,2023-05-11,West,Web,0.106
+1069,2025-03-15,East,Web,0.238
+1070,2025-07-24,Central,Web,0.545
+1071,2025-09-12,North,Mobile App,0.508
+1072,2023-07-02,West,Web,0.063
+1073,2025-09-09,West,Web,0.204
+1074,2023-12-30,Central,Web,0.031
+1075,2023-02-08,East,Mobile App,0.143
+1076,2024-05-11,Central,Web,0.192
+1077,2025-09-08,South,Web,0.344
+1078,2025-07-09,Central,Web,0.17
+1079,2024-12-22,South,Marketplace,0.404
+1080,2023-01-16,North,Web,0.369
+1081,2024-05-07,West,Mobile App,0.211
+1082,2025-06-12,West,Web,0.318
+1083,2023-11-07,East,Web,0.577
+1084,2025-01-08,Central,Web,0.155
+1085,2024-06-29,North,Web,0.294
+1086,2024-02-18,South,Web,0.397
+1087,2023-09-08,East,Web,0.333
+1088,2025-01-28,North,Web,0.356
+1089,2025-11-28,North,Mobile App,0.188
+1090,2025-03-24,South,Marketplace,0.21
+1091,2023-01-29,South,Web,0.371
+1092,2025-08-15,West,Mobile App,0.606
+1093,2024-04-21,Central,Marketplace,0.146
+1094,2023-11-14,East,Mobile App,0.37
+1095,2023-09-02,Central,Web,0.133
+1096,2025-01-17,East,Mobile App,0.521
+1097,2024-11-27,North,Web,0.432
+1098,2023-09-29,South,Mobile App,0.457
+1099,2024-01-12,South,Web,0.119
+1100,2023-09-23,North,Web,0.577
+1101,2025-07-14,North,Web,0.064
+1102,2025-07-09,East,Web,0.118
+1103,2023-12-06,North,Mobile App,0.081
+1104,2024-01-24,East,Web,0.41
+1105,2024-07-30,Central,Mobile App,0.202
+1106,2023-01-03,South,Web,0.259
+1107,2024-01-11,South,Web,0.246
+1108,2023-11-20,South,Mobile App,0.132
+1109,2023-05-26,Central,Marketplace,0.161
+1110,2023-10-20,Central,Web,0.352
+1111,2024-03-07,West,Web,0.355
+1112,2024-12-05,East,Marketplace,0.062
+1113,2025-08-06,East,Web,0.777
+1114,2024-08-07,West,Marketplace,0.666
+1115,2024-02-03,South,Mobile App,0.112
+1116,2025-03-27,East,Web,0.235
+1117,2025-08-21,East,Web,0.057
+1118,2023-07-06,South,Web,0.047
+1119,2023-03-02,North,Web,0.519
+1120,2025-07-27,North,Marketplace,0.192
+1121,2024-12-10,West,Mobile App,0.486
+1122,2025-03-17,Central,Mobile App,0.242
+1123,2023-01-11,East,Mobile App,0.115
+1124,2023-08-14,East,Web,0.149
+1125,2024-07-17,West,Mobile App,0.213
+1126,2025-02-10,West,Web,0.336
+1127,2025-06-03,East,Mobile App,0.212
+1128,2023-08-14,South,Web,0.32
+1129,2025-04-04,South,Mobile App,0.174
+1130,2023-08-06,Central,Marketplace,0.191
+1131,2025-07-25,East,Web,0.078
+1132,2025-01-22,East,Web,0.135
+1133,2024-05-20,East,Mobile App,0.527
+1134,2023-09-16,East,Web,0.229
+1135,2023-02-23,West,Mobile App,0.225
+1136,2024-12-27,North,Marketplace,0.496
+1137,2024-11-19,East,Web,0.58
+1138,2025-11-09,North,Web,0.045
+1139,2024-02-23,South,Mobile App,0.201
+1140,2024-11-20,Central,Web,0.224
+1141,2025-04-29,South,Web,0.262
+1142,2023-03-03,East,Marketplace,0.143
+1143,2023-08-04,South,Mobile App,0.036
+1144,2023-01-03,West,Web,0.271
+1145,2023-06-09,North,Web,0.29
+1146,2025-02-19,East,Mobile App,0.188
+1147,2025-06-11,West,Mobile App,0.132
+1148,2023-11-25,North,Mobile App,0.42
+1149,2024-08-02,West,Web,0.295
+1150,2025-08-09,South,Marketplace,0.209
+1151,2024-09-26,East,Mobile App,0.18
+1152,2025-09-14,South,Mobile App,0.044
+1153,2025-07-09,Central,Mobile App,0.391
+1154,2025-01-07,East,Web,0.121
+1155,2023-06-19,South,Marketplace,0.206
+1156,2024-06-04,East,Web,0.213
+1157,2023-02-09,North,Web,0.227
+1158,2025-08-12,East,Mobile App,0.177
+1159,2025-09-10,East,Mobile App,0.35
+1160,2025-09-01,North,Mobile App,0.35
+1161,2023-02-07,South,Mobile App,0.058
+1162,2023-11-24,East,Web,0.057
+1163,2025-07-02,West,Marketplace,0.264
+1164,2024-03-29,East,Web,0.132
+1165,2023-02-06,South,Marketplace,0.121
+1166,2025-08-30,North,Web,0.522
+1167,2025-03-06,South,Mobile App,0.281
+1168,2025-08-30,Central,Web,0.386
+1169,2024-08-15,East,Mobile App,0.454
+1170,2025-11-29,East,Marketplace,0.383
+1171,2023-08-12,North,Web,0.353
+1172,2023-11-14,East,Mobile App,0.095
+1173,2023-12-15,West,Mobile App,0.122
+1174,2023-04-25,West,Mobile App,0.184
+1175,2024-11-28,South,Marketplace,0.042
+1176,2025-11-29,North,Web,0.197
+1177,2023-02-09,Central,Web,0.323
+1178,2023-08-04,South,Web,0.211
+1179,2023-12-02,North,Web,0.57
+1180,2023-04-02,North,Web,0.281
+1181,2023-12-19,South,Mobile App,0.075
+1182,2024-07-24,South,Web,0.809
+1183,2025-03-26,East,Web,0.034
+1184,2025-02-19,Central,Web,0.064
+1185,2023-12-29,West,Mobile App,0.342
+1186,2024-07-10,East,Mobile App,0.407
+1187,2023-12-22,North,Web,0.114
+1188,2023-07-10,Central,Marketplace,0.257
+1189,2024-02-26,Central,Web,0.49
+1190,2024-11-30,South,Marketplace,0.134
+1191,2023-01-07,Central,Mobile App,0.306
+1192,2023-05-13,Central,Web,0.169
+1193,2024-07-10,North,Mobile App,0.133
+1194,2025-04-05,East,Mobile App,0.225
+1195,2025-01-30,Central,Web,0.408
+1196,2025-11-20,South,Marketplace,0.08
+1197,2024-06-18,East,Web,0.302
+1198,2024-03-01,South,Web,0.413
+1199,2024-11-02,Central,Web,0.272
+1200,2023-12-29,East,Web,0.381
+1201,2023-03-23,Central,Web,0.257
+1202,2023-12-22,North,Marketplace,0.501
+1203,2024-08-11,East,Web,0.204
+1204,2023-10-22,South,Web,0.478
+1205,2023-01-17,North,Mobile App,0.377
+1206,2023-12-26,West,Marketplace,0.44
+1207,2025-05-15,South,Marketplace,0.035
+1208,2024-11-30,Central,Mobile App,0.113
+1209,2024-03-23,South,Marketplace,0.284
+1210,2025-05-05,West,Mobile App,0.081
+1211,2023-12-31,South,Marketplace,0.366
+1212,2024-11-05,North,Mobile App,0.389
+1213,2025-10-04,South,Web,0.271
+1214,2024-04-11,East,Web,0.212
+1215,2024-02-18,West,Mobile App,0.13
+1216,2024-08-08,South,Web,0.191
+1217,2025-09-20,West,Web,0.065
+1218,2024-07-25,North,Mobile App,0.303
+1219,2023-12-01,East,Marketplace,0.109
+1220,2023-02-06,Central,Web,0.181
+1221,2025-09-15,South,Mobile App,0.082
+1222,2023-10-05,North,Mobile App,0.201
+1223,2025-07-04,West,Marketplace,0.578
+1224,2024-04-28,West,Marketplace,0.021
+1225,2024-12-31,North,Mobile App,0.054
+1226,2023-07-11,South,Mobile App,0.267
+1227,2025-11-06,Central,Web,0.093
+1228,2024-06-07,South,Mobile App,0.377
+1229,2025-07-06,East,Mobile App,0.298
+1230,2024-02-05,South,Marketplace,0.399
+1231,2025-06-04,East,Mobile App,0.317
+1232,2024-12-05,West,Web,0.156
+1233,2023-01-22,East,Mobile App,0.07
+1234,2024-04-18,Central,Web,0.399
+1235,2023-07-29,North,Web,0.392
+1236,2023-11-02,East,Web,0.137
+1237,2024-12-04,South,Web,0.369
+1238,2024-11-17,East,Mobile App,0.428
+1239,2023-10-12,West,Web,0.376
+1240,2024-12-16,East,Web,0.327
+1241,2025-02-01,Central,Marketplace,0.247
+1242,2025-08-05,East,Web,0.538
+1243,2024-01-16,Central,Web,0.375
+1244,2024-04-04,South,Web,0.318
+1245,2025-10-27,West,Web,0.465
+1246,2023-01-29,North,Web,0.459
+1247,2025-06-25,South,Web,0.146
+1248,2025-11-22,South,Mobile App,0.36
+1249,2025-05-28,North,Web,0.527
+1250,2023-03-20,East,Web,0.468
+1251,2025-08-04,East,Marketplace,0.282
+1252,2024-04-03,East,Web,0.358
+1253,2024-07-23,West,Marketplace,0.129
+1254,2025-01-07,South,Web,0.12
+1255,2024-05-30,Central,Web,0.59
+1256,2024-02-01,North,Mobile App,0.118
+1257,2023-02-08,South,Web,0.51
+1258,2025-06-05,East,Web,0.127
+1259,2025-03-07,North,Mobile App,0.332
+1260,2023-06-06,Central,Web,0.489
+1261,2025-06-02,South,Mobile App,0.407
+1262,2025-08-31,South,Marketplace,0.267
+1263,2025-11-11,West,Web,0.484
+1264,2025-04-28,South,Mobile App,0.4
+1265,2025-01-17,South,Mobile App,0.146
+1266,2025-09-15,Central,Marketplace,0.552
+1267,2023-01-21,Central,Mobile App,0.492
+1268,2023-10-30,North,Marketplace,0.106
+1269,2025-05-18,East,Web,0.43
+1270,2023-03-25,Central,Mobile App,0.249
+1271,2024-07-23,North,Web,0.417
+1272,2025-07-22,South,Web,0.468
+1273,2025-10-05,North,Marketplace,0.031
+1274,2025-03-03,North,Web,0.059
+1275,2025-03-02,North,Marketplace,0.048
+1276,2024-05-06,North,Web,0.146
+1277,2023-07-27,Central,Mobile App,0.551
+1278,2024-03-05,East,Web,0.087
+1279,2025-09-11,North,Web,0.342
+1280,2024-06-03,West,Web,0.7
+1281,2024-08-13,South,Mobile App,0.13
+1282,2025-11-16,South,Web,0.256
+1283,2023-07-18,South,Mobile App,0.355
+1284,2024-01-22,South,Web,0.131
+1285,2023-12-15,South,Web,0.659
+1286,2025-08-17,North,Web,0.447
+1287,2024-11-23,East,Web,0.201
+1288,2024-01-13,West,Mobile App,0.577
+1289,2025-06-17,Central,Marketplace,0.245
+1290,2025-07-04,West,Web,0.172
+1291,2024-06-10,Central,Mobile App,0.109
+1292,2025-01-03,Central,Mobile App,0.153
+1293,2023-07-25,West,Web,0.205
+1294,2024-03-30,North,Web,0.211
+1295,2024-06-04,South,Mobile App,0.173
+1296,2025-10-13,North,Web,0.153
+1297,2025-08-13,South,Web,0.27
+1298,2024-12-26,East,Web,0.442
+1299,2025-10-10,Central,Mobile App,0.313
+1300,2024-05-15,West,Web,0.223
+1301,2023-04-27,East,Web,0.215
+1302,2024-01-21,South,Web,0.565
+1303,2024-08-06,North,Web,0.127
+1304,2024-01-30,West,Web,0.547
+1305,2024-12-21,Central,Marketplace,0.355
+1306,2023-03-13,East,Web,0.292
+1307,2023-10-01,Central,Mobile App,0.111
+1308,2023-12-04,South,Web,0.527
+1309,2024-08-29,Central,Mobile App,0.232
+1310,2023-06-15,North,Mobile App,0.287
+1311,2023-01-11,East,Web,0.367
+1312,2024-12-29,East,Mobile App,0.228
+1313,2025-03-11,North,Web,0.333
+1314,2023-04-12,Central,Mobile App,0.292
+1315,2025-02-17,North,Web,0.236
+1316,2023-08-02,West,Marketplace,0.479
+1317,2024-02-05,North,Mobile App,0.28
+1318,2024-08-10,Central,Marketplace,0.241
+1319,2025-06-07,North,Mobile App,0.023
+1320,2024-08-14,South,Web,0.487
+1321,2023-04-02,North,Mobile App,0.149
+1322,2024-11-03,North,Marketplace,0.571
+1323,2024-12-14,Central,Marketplace,0.431
+1324,2025-07-24,West,Web,0.419
+1325,2023-08-30,West,Mobile App,0.209
+1326,2023-01-02,Central,Web,0.415
+1327,2023-08-13,Central,Mobile App,0.493
+1328,2025-03-11,Central,Web,0.317
+1329,2024-08-11,South,Web,0.125
+1330,2023-04-26,East,Marketplace,0.096
+1331,2025-07-06,North,Web,0.159
+1332,2023-07-13,Central,Mobile App,0.141
+1333,2025-05-20,Central,Mobile App,0.034
+1334,2023-03-31,Central,Web,0.103
+1335,2023-05-02,West,Web,0.216
+1336,2023-05-23,Central,Mobile App,0.11
+1337,2025-09-20,North,Web,0.554
+1338,2023-04-16,Central,Mobile App,0.288
+1339,2025-06-05,North,Marketplace,0.104
+1340,2024-03-03,South,Web,0.348
+1341,2023-11-13,East,Web,0.548
+1342,2024-09-26,West,Web,0.414
+1343,2023-01-09,North,Mobile App,0.216
+1344,2025-02-12,South,Web,0.112
+1345,2023-08-11,East,Web,0.146
+1346,2024-07-06,East,Mobile App,0.638
+1347,2024-12-16,East,Marketplace,0.098
+1348,2023-04-21,North,Web,0.475
+1349,2023-09-08,South,Web,0.167
+1350,2024-01-18,Central,Marketplace,0.459
+1351,2023-01-07,South,Mobile App,0.503
+1352,2024-04-03,South,Mobile App,0.294
+1353,2023-07-27,South,Mobile App,0.405
+1354,2025-06-18,North,Marketplace,0.388
+1355,2023-01-22,North,Mobile App,0.282
+1356,2024-02-14,North,Marketplace,0.142
+1357,2025-06-13,South,Mobile App,0.099
+1358,2024-05-29,North,Mobile App,0.098
+1359,2025-03-19,East,Web,0.084
+1360,2025-05-23,North,Web,0.389
+1361,2023-01-14,West,Mobile App,0.14
+1362,2025-08-28,North,Web,0.335
+1363,2025-09-04,North,Mobile App,0.308
+1364,2025-10-10,North,Web,0.372
+1365,2025-11-01,North,Mobile App,0.092
+1366,2023-03-28,West,Web,0.093
+1367,2025-06-27,Central,Mobile App,0.137
+1368,2023-05-02,North,Mobile App,0.156
+1369,2025-01-19,East,Web,0.343
+1370,2024-11-15,West,Mobile App,0.247
+1371,2023-11-05,Central,Web,0.171
+1372,2024-11-25,North,Web,0.264
+1373,2023-10-15,Central,Web,0.619
+1374,2023-11-03,East,Web,0.166
+1375,2025-07-02,West,Marketplace,0.105
+1376,2024-10-23,West,Web,0.091
+1377,2024-07-02,Central,Mobile App,0.33
+1378,2023-11-08,North,Web,0.248
+1379,2025-05-22,South,Mobile App,0.517
+1380,2025-07-12,West,Web,0.282
+1381,2025-01-24,South,Mobile App,0.875
+1382,2023-02-04,West,Mobile App,0.288
+1383,2024-03-20,North,Mobile App,0.475
+1384,2023-04-03,North,Web,0.424
+1385,2023-12-19,West,Mobile App,0.094
+1386,2025-06-21,Central,Web,0.132
+1387,2025-05-11,North,Web,0.201
+1388,2023-06-08,North,Web,0.098
+1389,2025-08-14,East,Web,0.472
+1390,2023-01-24,North,Web,0.196
+1391,2024-02-08,East,Mobile App,0.26
+1392,2025-03-15,North,Web,0.142
+1393,2024-05-30,North,Web,0.287
+1394,2025-01-01,Central,Web,0.168
+1395,2024-06-15,Central,Mobile App,0.203
+1396,2025-08-13,North,Mobile App,0.487
+1397,2023-06-01,West,Web,0.623
+1398,2025-08-04,West,Mobile App,0.465
+1399,2024-08-30,North,Mobile App,0.359
+1400,2024-02-24,West,Web,0.131
+1401,2025-05-15,North,Mobile App,0.132
+1402,2024-07-31,Central,Mobile App,0.447
+1403,2023-12-01,South,Mobile App,0.28
+1404,2025-07-20,East,Web,0.272
+1405,2023-10-22,West,Web,0.301
+1406,2025-01-24,West,Web,0.168
+1407,2023-07-05,Central,Mobile App,0.256
+1408,2024-09-28,West,Marketplace,0.398
+1409,2024-06-13,North,Web,0.034
+1410,2023-01-21,North,Web,0.284
+1411,2025-06-29,South,Mobile App,0.4
+1412,2025-05-16,South,Mobile App,0.116
+1413,2025-03-04,South,Marketplace,0.255
+1414,2023-04-10,North,Mobile App,0.14
+1415,2025-01-21,South,Marketplace,0.295
+1416,2024-04-22,South,Web,0.048
+1417,2025-07-28,North,Web,0.482
+1418,2024-06-09,Central,Web,0.254
+1419,2023-11-30,West,Mobile App,0.15
+1420,2023-01-02,East,Web,0.379
+1421,2024-01-10,North,Web,0.046
+1422,2023-10-20,North,Web,0.323
+1423,2025-04-16,East,Web,0.38
+1424,2025-10-01,East,Marketplace,0.448
+1425,2024-07-06,South,Web,0.179
+1426,2023-11-14,East,Web,0.265
+1427,2024-01-16,West,Mobile App,0.635
+1428,2023-01-14,West,Web,0.387
+1429,2024-05-18,West,Mobile App,0.17
+1430,2023-08-19,West,Mobile App,0.158
+1431,2023-05-10,West,Marketplace,0.419
+1432,2025-04-17,South,Marketplace,0.377
+1433,2025-06-09,North,Web,0.333
+1434,2023-01-28,East,Mobile App,0.318
+1435,2023-03-07,North,Web,0.22
+1436,2023-09-18,East,Web,0.069
+1437,2024-04-04,South,Web,0.63
+1438,2023-10-28,South,Web,0.383
+1439,2025-07-07,Central,Marketplace,0.153
+1440,2023-10-14,Central,Web,0.119
+1441,2025-10-30,South,Mobile App,0.164
+1442,2024-09-21,South,Web,0.56
+1443,2023-09-27,East,Web,0.192
+1444,2024-08-14,South,Marketplace,0.45
+1445,2025-04-23,North,Web,0.099
+1446,2025-05-11,East,Mobile App,0.124
+1447,2023-05-13,South,Web,0.266
+1448,2025-08-29,East,Web,0.088
+1449,2024-05-27,East,Web,0.28
+1450,2023-11-09,West,Mobile App,0.474
+1451,2024-07-29,Central,Web,0.389
+1452,2025-06-04,East,Web,0.481
+1453,2024-11-17,East,Web,0.32
+1454,2023-06-14,West,Mobile App,0.211
+1455,2023-11-01,South,Mobile App,0.234
+1456,2023-06-05,East,Mobile App,0.145
+1457,2024-09-11,West,Web,0.185
+1458,2025-08-14,North,Marketplace,0.284
+1459,2023-11-30,West,Mobile App,0.344
+1460,2025-08-26,Central,Mobile App,0.121
+1461,2024-05-25,Central,Mobile App,0.074
+1462,2025-11-09,South,Mobile App,0.069
+1463,2023-10-09,South,Web,0.255
+1464,2025-03-07,Central,Marketplace,0.578
+1465,2025-10-21,Central,Marketplace,0.564
+1466,2023-04-29,East,Web,0.017
+1467,2025-11-24,Central,Web,0.399
+1468,2023-07-17,South,Marketplace,0.234
+1469,2024-04-29,Central,Web,0.185
+1470,2025-04-16,South,Marketplace,0.379
+1471,2025-10-05,North,Web,0.54
+1472,2024-11-21,Central,Web,0.488
+1473,2025-11-01,South,Web,0.376
+1474,2024-05-04,West,Web,0.289
+1475,2023-10-03,East,Web,0.149
+1476,2024-11-23,South,Web,0.198
+1477,2023-08-30,Central,Mobile App,0.266
+1478,2023-05-06,Central,Marketplace,0.219
+1479,2023-08-05,North,Web,0.157
+1480,2025-11-28,West,Mobile App,0.303
+1481,2024-05-09,South,Mobile App,0.214
+1482,2024-03-02,West,Mobile App,0.272
+1483,2025-07-07,North,Mobile App,0.21
+1484,2023-05-31,East,Web,0.225
+1485,2024-01-19,West,Web,0.453
+1486,2023-11-04,North,Web,0.289
+1487,2025-01-15,South,Web,0.281
+1488,2025-06-10,East,Mobile App,0.915
+1489,2024-01-10,Central,Web,0.555
+1490,2025-10-28,North,Marketplace,0.333
+1491,2023-05-09,Central,Marketplace,0.362
+1492,2025-10-11,East,Marketplace,0.13
+1493,2024-10-30,North,Marketplace,0.274
+1494,2024-05-31,North,Web,0.618
+1495,2023-03-27,East,Mobile App,0.434
+1496,2023-11-07,South,Web,0.108
+1497,2024-03-02,North,Mobile App,0.596
+1498,2023-04-24,East,Marketplace,0.503
+1499,2023-10-30,West,Marketplace,0.466
+1500,2025-01-13,Central,Web,0.275
+1501,2024-08-10,North,Mobile App,0.279
+1502,2025-09-13,West,Web,0.271
+1503,2023-12-11,North,Web,0.106
+1504,2025-03-24,South,Mobile App,0.365
+1505,2025-03-11,East,Web,0.13
+1506,2025-10-21,North,Marketplace,0.522
+1507,2023-12-27,East,Web,0.257
+1508,2025-10-06,North,Marketplace,0.194
+1509,2024-12-04,South,Web,0.405
+1510,2024-07-28,South,Mobile App,0.268
+1511,2024-11-18,West,Mobile App,0.202
+1512,2025-02-19,South,Marketplace,0.033
+1513,2024-08-07,East,Web,0.268
+1514,2024-08-11,South,Marketplace,0.145
+1515,2024-05-03,North,Web,0.209
+1516,2025-08-28,South,Web,0.166
+1517,2024-05-08,East,Web,0.133
+1518,2023-01-19,North,Mobile App,0.4
+1519,2024-02-01,West,Web,0.572
+1520,2025-09-27,West,Mobile App,0.366
+1521,2025-04-30,West,Mobile App,0.546
+1522,2025-04-01,North,Web,0.482
+1523,2024-03-30,West,Marketplace,0.049
+1524,2024-12-25,South,Web,0.308
+1525,2024-12-11,North,Marketplace,0.072
+1526,2023-05-23,North,Web,0.482
+1527,2025-07-05,North,Mobile App,0.305
+1528,2025-04-07,Central,Web,0.761
+1529,2024-08-27,East,Web,0.104
+1530,2023-11-01,Central,Web,0.359
+1531,2025-01-05,Central,Web,0.309
+1532,2023-10-18,Central,Web,0.595
+1533,2023-04-12,East,Web,0.228
+1534,2025-05-16,Central,Web,0.474
+1535,2025-08-25,West,Mobile App,0.364
+1536,2025-08-31,North,Mobile App,0.469
+1537,2025-04-21,North,Marketplace,0.221
+1538,2025-08-19,South,Mobile App,0.366
+1539,2025-07-30,West,Mobile App,0.162
+1540,2025-10-23,East,Mobile App,0.166
+1541,2023-03-26,North,Web,0.325
+1542,2023-11-24,Central,Mobile App,0.559
+1543,2025-03-26,South,Web,0.415
+1544,2024-03-29,South,Marketplace,0.356
+1545,2024-09-20,North,Mobile App,0.124
+1546,2024-10-26,West,Web,0.647
+1547,2023-01-12,South,Mobile App,0.303
+1548,2023-10-31,North,Web,0.067
+1549,2025-09-01,West,Web,0.042
+1550,2025-02-21,North,Web,0.366
+1551,2023-02-12,North,Mobile App,0.23
+1552,2025-08-01,West,Mobile App,0.045
+1553,2023-12-09,West,Mobile App,0.365
+1554,2024-05-12,West,Web,0.36
+1555,2023-12-30,North,Mobile App,0.463
+1556,2025-06-09,South,Mobile App,0.24
+1557,2024-03-02,East,Web,0.186
+1558,2025-10-01,East,Mobile App,0.3
+1559,2023-01-21,North,Web,0.254
+1560,2024-02-11,North,Web,0.371
+1561,2024-09-10,South,Web,0.265
+1562,2025-10-11,West,Mobile App,0.748
+1563,2023-12-02,North,Web,0.283
+1564,2024-02-03,Central,Web,0.198
+1565,2025-03-03,West,Web,0.21
+1566,2024-12-15,North,Web,0.272
+1567,2023-02-20,Central,Web,0.354
+1568,2023-11-20,South,Web,0.483
+1569,2025-02-27,Central,Mobile App,0.3
+1570,2023-05-21,North,Web,0.51
+1571,2024-04-14,East,Mobile App,0.198
+1572,2025-02-25,North,Mobile App,0.398
+1573,2025-08-21,East,Web,0.388
+1574,2025-10-04,South,Web,0.181
+1575,2024-01-08,South,Marketplace,0.231
+1576,2024-05-08,West,Web,0.3
+1577,2025-01-20,West,Web,0.769
+1578,2023-10-18,East,Web,0.397
+1579,2023-04-16,East,Mobile App,0.286
+1580,2024-10-31,South,Mobile App,0.379
+1581,2023-01-02,Central,Marketplace,0.188
+1582,2024-08-11,East,Marketplace,0.514
+1583,2024-10-05,East,Web,0.34
+1584,2023-03-31,Central,Web,0.357
+1585,2023-12-16,West,Web,0.54
+1586,2025-11-28,West,Web,0.406
+1587,2025-06-27,East,Web,0.248
+1588,2023-06-08,West,Web,0.347
+1589,2025-08-16,West,Web,0.206
+1590,2023-11-08,West,Web,0.331
+1591,2024-03-20,South,Web,0.084
+1592,2023-10-25,North,Marketplace,0.13
+1593,2025-08-09,East,Mobile App,0.481
+1594,2023-02-05,East,Marketplace,0.218
+1595,2024-07-12,South,Web,0.153
+1596,2025-06-09,North,Web,0.19
+1597,2023-05-21,North,Web,0.297
+1598,2025-06-05,South,Web,0.455
+1599,2024-12-26,Central,Web,0.24
+1600,2025-11-15,Central,Marketplace,0.392
+1601,2024-06-04,North,Marketplace,0.032
+1602,2023-01-10,Central,Web,0.303
+1603,2025-09-10,Central,Web,0.124
+1604,2024-01-13,Central,Web,0.423
+1605,2024-11-12,North,Web,0.101
+1606,2024-08-06,Central,Web,0.386
+1607,2023-06-01,East,Web,0.133
+1608,2024-12-20,North,Web,0.237
+1609,2025-05-08,South,Web,0.188
+1610,2023-02-19,Central,Web,0.408
+1611,2024-10-25,West,Web,0.576
+1612,2024-06-14,North,Web,0.075
+1613,2025-05-06,South,Marketplace,0.029
+1614,2023-05-26,East,Web,0.161
+1615,2025-07-03,South,Marketplace,0.066
+1616,2025-09-19,Central,Mobile App,0.154
+1617,2023-08-30,West,Marketplace,0.121
+1618,2024-08-03,Central,Mobile App,0.234
+1619,2024-11-17,South,Mobile App,0.136
+1620,2024-04-27,North,Marketplace,0.371
+1621,2024-11-03,West,Web,0.683
+1622,2024-09-22,West,Web,0.251
+1623,2024-10-22,South,Marketplace,0.254
+1624,2024-10-23,Central,Mobile App,0.441
+1625,2025-03-15,South,Marketplace,0.506
+1626,2024-02-23,West,Mobile App,0.015
+1627,2025-09-14,South,Marketplace,0.234
+1628,2024-10-11,West,Mobile App,0.217
+1629,2025-08-26,Central,Mobile App,0.238
+1630,2024-08-12,North,Mobile App,0.503
+1631,2024-05-23,North,Marketplace,0.235
+1632,2024-03-16,South,Mobile App,0.186
+1633,2025-07-09,West,Mobile App,0.547
+1634,2025-02-08,North,Mobile App,0.366
+1635,2023-09-20,West,Web,0.285
+1636,2024-09-28,Central,Web,0.374
+1637,2024-04-03,South,Marketplace,0.06
+1638,2025-09-25,West,Mobile App,0.133
+1639,2024-11-30,South,Web,0.086
+1640,2023-10-29,West,Web,0.519
+1641,2024-07-07,West,Mobile App,0.138
+1642,2023-10-15,Central,Mobile App,0.27
+1643,2024-09-12,South,Mobile App,0.172
+1644,2025-10-02,East,Mobile App,0.112
+1645,2023-02-05,West,Web,0.582
+1646,2025-01-13,West,Web,0.356
+1647,2023-12-19,North,Web,0.668
+1648,2023-03-14,South,Mobile App,0.237
+1649,2024-10-09,East,Web,0.162
+1650,2024-02-29,Central,Mobile App,0.467
+1651,2025-09-25,East,Mobile App,0.064
+1652,2024-12-08,Central,Mobile App,0.345
+1653,2024-07-14,East,Marketplace,0.432
+1654,2025-04-07,East,Web,0.567
+1655,2025-08-13,South,Mobile App,0.215
+1656,2024-05-31,North,Web,0.264
+1657,2024-03-03,East,Web,0.242
+1658,2023-06-09,West,Web,0.293
+1659,2023-05-29,West,Web,0.078
+1660,2025-02-14,West,Mobile App,0.538
+1661,2023-03-08,North,Mobile App,0.291
+1662,2025-10-10,East,Web,0.534
+1663,2024-01-16,Central,Web,0.467
+1664,2023-02-27,Central,Mobile App,0.486
+1665,2023-12-08,South,Mobile App,0.249
+1666,2024-12-27,North,Web,0.093
+1667,2025-02-08,East,Mobile App,0.171
+1668,2024-09-05,West,Mobile App,0.263
+1669,2023-12-20,North,Mobile App,0.306
+1670,2023-04-26,North,Web,0.473
+1671,2024-10-23,East,Mobile App,0.48
+1672,2024-03-28,South,Mobile App,0.271
+1673,2023-10-14,South,Mobile App,0.337
+1674,2025-10-13,South,Mobile App,0.183
+1675,2023-11-07,West,Marketplace,0.437
+1676,2023-07-27,West,Web,0.436
+1677,2024-09-09,East,Marketplace,0.258
+1678,2024-03-21,South,Mobile App,0.471
+1679,2024-10-31,East,Mobile App,0.293
+1680,2024-09-24,South,Web,0.363
+1681,2023-02-24,North,Web,0.577
+1682,2025-06-30,Central,Mobile App,0.566
+1683,2025-11-01,Central,Mobile App,0.219
+1684,2024-10-18,South,Web,0.663
+1685,2025-09-06,East,Mobile App,0.727
+1686,2024-05-29,West,Web,0.534
+1687,2023-08-25,South,Marketplace,0.129
+1688,2023-12-14,South,Marketplace,0.042
+1689,2024-09-18,West,Web,0.213
+1690,2024-09-21,South,Marketplace,0.396
+1691,2023-12-30,North,Marketplace,0.295
+1692,2023-11-17,West,Web,0.113
+1693,2023-10-13,North,Mobile App,0.332
+1694,2023-05-29,Central,Web,0.11
+1695,2024-02-10,West,Mobile App,0.127
+1696,2025-09-04,West,Web,0.208
+1697,2024-03-31,East,Web,0.395
+1698,2025-03-10,East,Web,0.283
+1699,2025-10-09,West,Web,0.359
+1700,2025-02-22,Central,Mobile App,0.456
+1701,2024-04-04,South,Web,0.577
+1702,2025-01-07,East,Web,0.279
+1703,2024-05-23,Central,Marketplace,0.06
+1704,2024-04-25,Central,Web,0.056
+1705,2023-04-24,East,Mobile App,0.328
+1706,2025-01-18,South,Marketplace,0.365
+1707,2023-12-27,East,Marketplace,0.442
+1708,2023-12-07,Central,Web,0.468
+1709,2025-02-08,North,Web,0.151
+1710,2025-01-30,East,Marketplace,0.181
+1711,2025-08-26,Central,Web,0.215
+1712,2024-03-24,East,Web,0.215
+1713,2025-04-14,Central,Web,0.329
+1714,2023-11-07,South,Web,0.252
+1715,2023-09-19,Central,Mobile App,0.052
+1716,2024-02-10,West,Mobile App,0.545
+1717,2023-05-23,North,Marketplace,0.23
+1718,2023-12-08,Central,Mobile App,0.27
+1719,2023-09-01,East,Web,0.563
+1720,2024-05-04,East,Web,0.294
+1721,2023-01-12,Central,Marketplace,0.026
+1722,2024-07-14,West,Web,0.51
+1723,2023-02-11,Central,Web,0.117
+1724,2024-11-08,South,Marketplace,0.124
+1725,2024-08-16,West,Mobile App,0.3
+1726,2023-05-14,Central,Web,0.201
+1727,2025-10-27,North,Marketplace,0.037
+1728,2025-08-05,West,Marketplace,0.318
+1729,2023-03-14,Central,Web,0.363
+1730,2024-02-03,North,Marketplace,0.256
+1731,2024-07-31,Central,Web,0.198
+1732,2025-05-08,South,Mobile App,0.185
+1733,2023-05-10,East,Marketplace,0.563
+1734,2025-07-19,Central,Marketplace,0.662
+1735,2023-09-23,West,Web,0.248
+1736,2025-03-03,Central,Web,0.565
+1737,2023-09-10,Central,Web,0.408
+1738,2025-04-01,Central,Mobile App,0.315
+1739,2023-06-13,Central,Web,0.03
+1740,2023-04-05,West,Web,0.136
+1741,2025-04-12,West,Web,0.203
+1742,2023-12-02,Central,Web,0.204
+1743,2025-04-01,East,Web,0.516
+1744,2023-08-26,Central,Mobile App,0.11
+1745,2024-01-16,West,Web,0.52
+1746,2025-06-17,South,Web,0.257
+1747,2024-04-27,Central,Marketplace,0.326
+1748,2025-06-20,Central,Mobile App,0.075
+1749,2025-11-14,Central,Web,0.133
+1750,2024-04-26,Central,Web,0.296
+1751,2025-07-05,North,Mobile App,0.252
+1752,2025-09-20,Central,Web,0.237
+1753,2025-08-21,West,Mobile App,0.098
+1754,2024-06-20,West,Web,0.452
+1755,2025-11-01,North,Web,0.035
+1756,2023-05-08,Central,Web,0.567
+1757,2023-04-02,East,Mobile App,0.405
+1758,2024-06-26,Central,Marketplace,0.166
+1759,2025-04-25,West,Web,0.311
+1760,2025-09-15,South,Mobile App,0.611
+1761,2024-03-22,South,Web,0.37
+1762,2024-01-25,East,Web,0.262
+1763,2024-11-02,Central,Marketplace,0.654
+1764,2023-02-12,North,Web,0.522
+1765,2023-09-11,Central,Marketplace,0.344
+1766,2024-10-24,East,Mobile App,0.22
+1767,2024-04-11,East,Marketplace,0.053
+1768,2023-10-14,East,Mobile App,0.185
+1769,2025-10-07,South,Web,0.113
+1770,2025-02-16,Central,Web,0.086
+1771,2023-12-11,Central,Web,0.225
+1772,2024-10-03,North,Web,0.41
+1773,2024-01-17,East,Web,0.137
+1774,2024-11-20,East,Web,0.254
+1775,2024-04-01,West,Marketplace,0.353
+1776,2025-09-09,West,Web,0.375
+1777,2023-03-24,South,Mobile App,0.115
+1778,2023-05-29,Central,Marketplace,0.437
+1779,2023-07-09,North,Marketplace,0.453
+1780,2025-06-01,North,Web,0.411
+1781,2023-09-20,East,Web,0.214
+1782,2024-02-04,North,Web,0.521
+1783,2025-02-02,East,Web,0.108
+1784,2024-08-31,Central,Web,0.498
+1785,2025-02-23,North,Mobile App,0.046
+1786,2023-04-11,East,Web,0.536
+1787,2025-03-30,Central,Mobile App,0.07
+1788,2025-03-30,Central,Marketplace,0.133
+1789,2024-02-24,East,Web,0.257
+1790,2023-05-04,East,Web,0.361
+1791,2024-02-26,South,Mobile App,0.168
+1792,2025-02-06,Central,Web,0.078
+1793,2024-04-27,East,Mobile App,0.033
+1794,2024-06-02,Central,Web,0.325
+1795,2023-06-04,North,Marketplace,0.255
+1796,2023-04-02,West,Web,0.773
+1797,2025-09-08,West,Web,0.167
+1798,2024-03-30,East,Mobile App,0.437
+1799,2024-08-20,East,Web,0.165
+1800,2024-05-24,Central,Web,0.11
+1801,2024-01-21,East,Web,0.163
+1802,2024-02-09,Central,Web,0.508
+1803,2023-09-03,East,Mobile App,0.155
+1804,2025-01-11,Central,Mobile App,0.375
+1805,2024-10-22,East,Mobile App,0.254
+1806,2024-10-11,South,Mobile App,0.097
+1807,2025-06-19,Central,Web,0.184
+1808,2023-03-06,South,Web,0.091
+1809,2025-11-02,South,Mobile App,0.094
+1810,2023-08-01,South,Marketplace,0.081
+1811,2023-08-30,South,Web,0.289
+1812,2024-05-07,North,Web,0.493
+1813,2023-12-04,West,Web,0.115
+1814,2023-06-22,North,Mobile App,0.366
+1815,2024-11-02,East,Mobile App,0.082
+1816,2023-06-13,East,Web,0.233
+1817,2024-04-09,West,Mobile App,0.304
+1818,2025-09-21,West,Web,0.494
+1819,2024-05-11,West,Web,0.143
+1820,2024-11-30,South,Mobile App,0.337
+1821,2024-01-30,North,Web,0.254
+1822,2024-12-03,East,Web,0.185
+1823,2023-11-04,North,Marketplace,0.032
+1824,2023-07-02,North,Marketplace,0.099
+1825,2024-09-20,North,Mobile App,0.127
+1826,2024-05-24,West,Web,0.063
+1827,2024-06-29,West,Web,0.318
+1828,2024-09-15,East,Marketplace,0.144
+1829,2024-08-16,East,Mobile App,0.129
+1830,2025-01-13,East,Marketplace,0.127
+1831,2024-07-07,North,Web,0.043
+1832,2023-01-21,West,Web,0.308
+1833,2024-07-07,South,Marketplace,0.475
+1834,2024-02-01,North,Mobile App,0.765
+1835,2024-09-16,Central,Web,0.139
+1836,2023-04-15,North,Web,0.373
+1837,2023-07-11,West,Web,0.167
+1838,2023-01-17,Central,Web,0.387
+1839,2024-01-28,North,Web,0.208
+1840,2024-02-29,West,Web,0.244
+1841,2023-05-09,West,Mobile App,0.245
+1842,2024-07-25,South,Web,0.272
+1843,2023-01-29,North,Marketplace,0.474
+1844,2025-10-30,West,Web,0.143
+1845,2023-08-30,East,Mobile App,0.246
+1846,2023-08-20,West,Web,0.138
+1847,2025-02-27,South,Mobile App,0.225
+1848,2024-12-15,West,Marketplace,0.255
+1849,2025-01-28,North,Mobile App,0.071
+1850,2025-03-12,North,Mobile App,0.664
+1851,2025-02-14,Central,Web,0.3
+1852,2024-12-26,North,Mobile App,0.229
+1853,2023-07-19,Central,Marketplace,0.365
+1854,2025-08-02,East,Marketplace,0.312
+1855,2023-03-20,South,Web,0.163
+1856,2025-08-13,East,Marketplace,0.477
+1857,2025-05-05,Central,Web,0.499
+1858,2024-04-11,West,Web,0.152
+1859,2024-08-03,West,Web,0.103
+1860,2025-07-28,East,Web,0.217
+1861,2024-03-24,West,Mobile App,0.262
+1862,2023-03-28,Central,Marketplace,0.364
+1863,2023-04-11,South,Mobile App,0.053
+1864,2025-10-28,North,Mobile App,0.497
+1865,2025-04-24,Central,Mobile App,0.431
+1866,2023-03-28,Central,Mobile App,0.168
+1867,2023-02-12,North,Web,0.406
+1868,2024-02-12,North,Mobile App,0.595
+1869,2024-10-25,South,Mobile App,0.244
+1870,2025-11-06,South,Mobile App,0.447
+1871,2023-05-28,South,Mobile App,0.477
+1872,2023-10-04,West,Marketplace,0.1
+1873,2023-08-20,Central,Web,0.204
+1874,2024-01-01,North,Web,0.364
+1875,2024-03-11,Central,Mobile App,0.309
+1876,2024-02-03,Central,Web,0.374
+1877,2024-05-13,South,Marketplace,0.144
+1878,2024-06-23,South,Web,0.795
+1879,2024-07-16,Central,Web,0.624
+1880,2024-03-17,South,Marketplace,0.36
+1881,2025-02-11,West,Web,0.38
+1882,2023-12-16,North,Mobile App,0.677
+1883,2024-06-03,Central,Web,0.464
+1884,2023-05-18,North,Web,0.042
+1885,2025-09-18,West,Mobile App,0.088
+1886,2024-01-03,South,Web,0.293
+1887,2023-12-26,East,Marketplace,0.255
+1888,2025-07-09,West,Mobile App,0.432
+1889,2023-11-25,East,Web,0.525
+1890,2025-08-19,North,Mobile App,0.22
+1891,2024-04-07,Central,Mobile App,0.071
+1892,2025-08-03,South,Web,0.094
+1893,2025-08-20,West,Web,0.37
+1894,2025-04-15,South,Web,0.423
+1895,2023-06-18,East,Mobile App,0.292
+1896,2023-08-05,East,Mobile App,0.441
+1897,2024-01-13,Central,Mobile App,0.464
+1898,2023-04-29,East,Mobile App,0.466
+1899,2023-07-09,Central,Mobile App,0.32
+1900,2025-02-05,West,Mobile App,0.145
+1901,2024-01-05,Central,Mobile App,0.136
+1902,2023-05-29,East,Web,0.089
+1903,2024-10-13,North,Marketplace,0.326
+1904,2025-02-08,Central,Mobile App,0.523
+1905,2024-01-09,South,Mobile App,0.242
+1906,2025-02-19,North,Mobile App,0.511
+1907,2023-06-09,Central,Web,0.118
+1908,2023-12-17,South,Mobile App,0.234
+1909,2025-06-10,North,Web,0.31
+1910,2024-06-06,Central,Mobile App,0.428
+1911,2024-06-05,West,Web,0.245
+1912,2025-02-21,South,Mobile App,0.556
+1913,2023-09-30,West,Mobile App,0.534
+1914,2025-07-24,East,Mobile App,0.27
+1915,2023-07-02,Central,Web,0.352
+1916,2024-05-02,Central,Marketplace,0.208
+1917,2025-04-25,South,Mobile App,0.238
+1918,2023-05-04,Central,Mobile App,0.362
+1919,2025-09-11,East,Web,0.167
+1920,2025-02-28,Central,Mobile App,0.184
+1921,2024-02-18,North,Web,0.181
+1922,2024-11-16,West,Mobile App,0.086
+1923,2023-04-23,East,Web,0.489
+1924,2025-06-06,East,Mobile App,0.103
+1925,2023-05-02,West,Mobile App,0.5
+1926,2023-02-08,West,Web,0.552
+1927,2024-05-11,East,Web,0.626
+1928,2025-02-18,West,Marketplace,0.22
+1929,2025-07-31,South,Web,0.339
+1930,2023-05-29,West,Mobile App,0.067
+1931,2025-10-18,North,Web,0.481
+1932,2024-10-22,North,Web,0.285
+1933,2023-10-29,South,Web,0.233
+1934,2023-08-26,West,Mobile App,0.263
+1935,2024-10-08,North,Web,0.21
+1936,2024-10-24,Central,Marketplace,0.243
+1937,2023-08-24,West,Mobile App,0.287
+1938,2023-07-22,South,Web,0.14
+1939,2023-09-13,West,Mobile App,0.227
+1940,2024-08-20,East,Web,0.023
+1941,2024-10-23,East,Mobile App,0.509
+1942,2023-08-23,North,Web,0.323
+1943,2024-06-17,East,Web,0.442
+1944,2025-05-09,South,Mobile App,0.203
+1945,2025-02-08,North,Marketplace,0.019
+1946,2024-06-24,South,Web,0.083
+1947,2023-08-01,South,Mobile App,0.494
+1948,2024-04-07,East,Web,0.104
+1949,2024-03-11,East,Mobile App,0.769
+1950,2023-10-10,South,Mobile App,0.425
+1951,2023-03-29,East,Web,0.098
+1952,2024-04-05,East,Web,0.168
+1953,2023-10-05,East,Web,0.116
+1954,2024-02-25,West,Web,0.182
+1955,2024-11-26,South,Web,0.179
+1956,2024-05-29,Central,Mobile App,0.245
+1957,2024-12-03,South,Marketplace,0.179
+1958,2023-01-19,North,Web,0.089
+1959,2023-01-23,East,Mobile App,0.288
+1960,2024-02-17,East,Mobile App,0.22
+1961,2025-11-19,Central,Marketplace,0.411
+1962,2023-04-18,North,Mobile App,0.391
+1963,2023-05-16,West,Mobile App,0.084
+1964,2023-12-28,South,Web,0.2
+1965,2023-05-09,West,Web,0.072
+1966,2024-05-29,North,Web,0.063
+1967,2024-03-24,Central,Web,0.271
+1968,2025-05-23,North,Web,0.263
+1969,2024-04-17,Central,Mobile App,0.366
+1970,2025-10-30,West,Web,0.337
+1971,2023-10-29,West,Mobile App,0.429
+1972,2023-08-19,North,Web,0.239
+1973,2025-07-11,North,Marketplace,0.151
+1974,2025-07-25,East,Marketplace,0.101
+1975,2023-04-22,Central,Web,0.497
+1976,2025-11-02,East,Web,0.531
+1977,2024-05-14,South,Mobile App,0.242
+1978,2025-07-20,South,Web,0.208
+1979,2024-08-20,North,Web,0.42
+1980,2023-08-22,West,Web,0.289
+1981,2024-08-24,South,Marketplace,0.334
+1982,2023-11-10,South,Marketplace,0.2
+1983,2024-07-19,East,Mobile App,0.18
+1984,2025-11-01,East,Mobile App,0.053
+1985,2023-07-28,South,Marketplace,0.411
+1986,2025-11-03,North,Marketplace,0.049
+1987,2025-11-09,East,Marketplace,0.164
+1988,2024-08-09,South,Web,0.082
+1989,2025-10-11,West,Web,0.492
+1990,2024-11-28,East,Mobile App,0.212
+1991,2023-05-12,South,Mobile App,0.471
+1992,2025-11-09,Central,Web,0.358
+1993,2024-06-19,East,Web,0.328
+1994,2025-10-10,Central,Marketplace,0.277
+1995,2023-08-15,East,Marketplace,0.084
+1996,2025-04-01,East,Web,0.238
+1997,2025-05-20,Central,Marketplace,0.308
+1998,2024-02-09,North,Mobile App,0.228
+1999,2023-07-21,South,Mobile App,0.447
+2000,2023-02-07,North,Web,0.377
